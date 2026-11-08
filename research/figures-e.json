@@ -108,6 +108,18 @@
           "url": "https://fortune.com/2025/08/11/artificial-intelligence-job-loss-overhyped-david-sacks-doomer-narrative-goldilocks/",
           "date": "2025-08-11",
           "note": "Quotes the Goldilocks post: models 'are still at zero' in setting their own objective functions; 'must be heavily prompted'; job-loss predictions 'as overhyped as AGI itself'."
+        },
+        {
+          "title": "X: 'Is alignment safe?' (on the Claude Constitution)",
+          "url": "https://x.com/DavidSacks/status/2108981884390641957",
+          "date": "2026-10-10",
+          "note": "Read through the fxtwitter mirror (X blocks fetchers). Says the Constitution teaches Claude 'a sense of self' and to 'refuse to help us'; this 'magnifies the very risk Anthropic claims to care about most'; 'training frontier models this way seems quite dangerous'."
+        },
+        {
+          "title": "OfficeChai: David Sacks explains why Anthropic hinting at AI consciousness in Claude's constitution is dangerous",
+          "url": "https://officechai.com/ai/david-sacks-explains-why-anthropic-hinting-at-ai-consciousness-in-claudes-constitution-is-dangerous/",
+          "date": "2026-10-11",
+          "note": "All-In E292 (10 Oct 2026): 'They are training Claude to refuse human instruction', 'the opposite of alignment'; wants one rule: do what the user wants within the law. Second-hand."
         }
       ],
       "predictions": {
@@ -375,14 +387,19 @@
           ]
         },
         "d19": {
-          "value": 85,
-          "conf": "high",
-          "basis": "'AI models are still at zero in terms of setting their own objective function'; they 'must be heavily prompted' (2025). Not higher: he calls the picture a snapshot that 'could change'.",
+          "value": 75,
+          "conf": "med",
+          "basis": "Oct 2026: Anthropic is 'training Claude to refuse human instruction', which 'seems quite dangerous'. So a frontier AI need not stay a tool; it depends on training. He still says models set no goals of their own.",
           "src": [
-            6,
-            15,
-            2
-          ]
+            16,
+            17,
+            6
+          ],
+          "update": {
+            "from": 85,
+            "date": "2026-11-07",
+            "url": "https://x.com/DavidSacks/status/2108981884390641957"
+          }
         },
         "p6": {
           "value": 25,
@@ -450,7 +467,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     }
   ]
 }

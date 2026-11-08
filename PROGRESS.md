@@ -237,3 +237,8 @@
   simulated runs (300 public): brand/screens/carte-densite-simulee-fr.png. Zoom and server-side table paging deferred until a few hundred real
   public results. Deployed.
 - Axis labels (10 Oct 2026): pole words at the two ends of each axis, axis name on its own line (axisLabels(), both maps); a plain-words description of the two chosen axes under the map controls (MX_DESC, EN+FR). Deployed.
+
+## 2026-11-07 (weekly routine, first run)
+- ROUTINE-WEEKLY.md + tools/weekly-health.sh created; first run done: Why-now to 7 Nov 2026 (6 added, 2 updated, 6 retired), 22 figures reviewed,
+  3 predictions changed (Altman s4 50→55, Hassabis p7 74→80, Sacks d19 85→75). Header date stamp now follows the Why-now asOf. Report:
+  research/weekly/2026-11-07.md. Deployed.

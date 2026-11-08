@@ -218,3 +218,12 @@ Propositions v8 moves both catastrophe items to the graded probability scale (ty
 - **Sam Harris**: d21 25 % → 64 · d20 20 % → 61 (road 83 → 77). No number of his own: "any actual probability we would assign to this is pretty much made up", yet a 10 % chance to "ignite the atmosphere" means "you don't do this initial test" (Making Sense #494, source 14). "A Chernobyl-scale event might be the best-case scenario" (#469, source 1). Inferred.
 
 Not verified: nothing new; Harris has given no number of his own.
+
+
+## Weekly update (2026-11-07)
+
+Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, d21).
+
+**Changed:** none.
+
+- **Sam Harris**: no new statement found that moves an item. Episodes in the period: #495–#501; the only AI episode is #499 "The Birth of AGI" with Kevin Roose (20 Oct 2026, https://www.samharris.org/podcasts/making-sense-episodes/499-the-birth-of-agi). Free-portion transcript (https://podscripts.co/podcasts/making-sense-with-sam-harris/499-the-birth-of-agi, no speaker labels, so attributions inferred from context): Harris finds it "shocking" that builders put extinction risk "somewhere in the double digits", says the public would think Trinity scientists who gave a 10–25 % chance of igniting the atmosphere were "nuts", that labs "seem to have forgotten many of their safety concerns", and that "People who serve food in the Open AI cafeteria have to go through more permits and inspections". All consistent with s6 72, s8 85, d20/d21 as they stand; no number of his own, so d20/d21 stay low. #498 (14 Oct, with Jaron Lanier) lists "tech leaders' capitulation to Trump" but no AI topic. Not verified: the paywalled remainder of #499.

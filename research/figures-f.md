@@ -294,3 +294,26 @@ Propositions v8 moves both catastrophe items to the graded probability scale (ty
 - **Mark Zuckerberg**: d21 3 % → 37 · d20 1 % → 25 (road 29 → 33). "I don't think the runaway case is a particularly likely one"; "I stay up at night worrying more about an untrustworthy actor having the super strong AI" (Dwarkesh, 2024, source 6). "There's a lot of rhetoric that is filled with doom" (NBC, Sept 2026, source 12). Wide access is "the best antidote" to AI hacking (Sources podcast transcript, source 14). No number; inferred.
 
 Not verified: nothing new; Musk's 20 % is from February 2025, and he dodged the same question in July 2026.
+
+
+## Weekly update (2026-11-07)
+
+Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, d21).
+
+### Elon Musk
+
+**Changed:** none.
+
+- *The Builders* with Walter Isaacson (transcript posted 26 Oct 2026, https://singjupost.com/transcript-walter-isaacson-interviews-elon-musk-the-builders-podcast/; reportedly recorded in August): "at least some percentage chance of it being an existential threat" (no number); "either be a participant or a spectator"; "I find it unlikely that humans would remain in control… So I hope the AI is nice to us"; "there won't be anything that humans can do that the AI and the robots can't do better"; proposes weekly calls and giving competitors access "a week before we release a model", since "competitors would keep each other honest"; regulators' "rulemaking is very slow". Consistent with d14 12, p7 97, p2 95, s6 30, d20/d21 as they stand; no number of his own, so d20/d21 unchanged.
+- X, 19 Oct 2026 (IBTimes, https://www.ibtimes.co.uk/elon-musk-superintelligent-ai-persuasion-warning-1826748, second-hand): superintelligence could be persuasive enough to "one-shot" even him. No item moves.
+- X, 5 Nov 2026 (The Tribune, https://www.tribuneindia.com/news/business/its-a-brave-new-world-elon-musk-fires-back-as-democrat-demands-pause-on-advanced-ai-ban-on-superintelligence): replied "It's a Brave New World" to Rep. Yassamin Ansari's call for a pause on advanced AI and a ban on superintelligence. Takes no position; not used.
+- NYC Council hearing, 16 Oct 2026 (CBS New York, https://www.cbsnews.com/newyork/news/space-x-nyc-council-elon-musk-ai-safety/): SpaceX was subpoenaed and a company representative testified, not Musk; the company "is preparing to rebrand its Grok AI platform as 'SpaceXAI Super Intelligence'". Not a statement by Musk.
+- Role: unchanged (SpaceX CEO, listed on Nasdaq as SPCX since June 2026; Tesla CEO). Not verified: the AI division's exact current name. Wikipedia's SpaceX article calls it "SpaceX Super Intelligence" (linked to a page titled "SpaceXAI"), while CBS says the Grok platform is about to be rebranded "SpaceXAI Super Intelligence". The role line ("renamed SpaceXAI in July 2026") was left as it is pending a primary source.
+
+### Mark Zuckerberg
+
+**Changed:** none.
+
+- Q3 2026 earnings call, 21 Oct 2026 (transcript, https://www.fool.com/earnings/call-transcripts/2026/10/21/meta-meta-q3-2026-earnings-call-transcript/): "we will be able to build super intelligence through scaling" (no date); "putting the power of personal superintelligence in everyone's hands… with individual empowerment as the source of prosperity, and balance of power is the foundation for safety"; Meta shipped "2 open weights models with Muse Glimmer and Muse Spark Open" while its frontier Muse models stay proprietary. Consistent with p7 80, p4 85, s11 75; nothing on slowing, the White House accord, auditors or regulation.
+- Crypto Briefing (12 Oct 2026, https://cryptobriefing.com/zuckerberg-meta-ai-frontier-rejects-slowdown/) says he "expanded" on his rejection of a coordinated slowdown in interviews "around October", but names none and quotes nothing; no primary source found. The September NBC interview (source 12) remains the latest primary statement.
+- Role: unchanged.

@@ -84,6 +84,12 @@
           "url": "https://www.transformernews.ai/p/ai-ceos-want-to-slow-down-the-worlds-davos-demis-hassabis-dario-amodei",
           "date": "2026-01-23",
           "note": "On Hassabis's 'slightly slower pace': 'I would prefer that. I think that would be better for the world'; an enforceable mutual slowdown is 'very hard'."
+        },
+        {
+          "title": "Anthropic files biggest IPO ever; CEO warns of risk to humanity from AI (AP via NBC Boston)",
+          "url": "https://www.nbcboston.com/news/national-international/anthropic-files-biggest-ipo-ever-ceo-warns-risk-humanity-ai/4037427/",
+          "date": "2026-10-26",
+          "note": "Anthropic's public S-1 says its models could 'pose catastrophic or existential risks to humanity'. AP recalls his Sept essay: slowing down for 'an extra year or two' before critical capability levels. No new number or policy position."
         }
       ],
       "predictions": {
@@ -506,7 +512,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "demis-hassabis",
@@ -599,6 +606,12 @@
           "url": "https://www.axios.com/2025/12/05/ai-hassabis-agi-risks-pdoom",
           "date": "2025-12-05",
           "note": "Infrastructure cyberterror 'probably almost already happening'; p(doom) 'non-zero'. Axios blocks fetchers: wording via search index and syndications."
+        },
+        {
+          "title": "Hassabis Cuts AGI Window to Two to Three Years While Safety Isn't Ready (Tech Times, on the WSJ Magazine profile by Ben Cohen)",
+          "url": "https://www.techtimes.com/articles/329362/20261022/hassabis-cuts-agi-window-two-three-years-while-safety-isnt-ready.htm",
+          "date": "2026-10-22",
+          "note": "Second-hand (WSJ not read): now expects AGI within two to three years, his shortest estimate yet; 'It's soon', 'I'm updating nearer and nearer'. Separately (Dublin): agent attacks are 'early warning shots'. Calls again for an international standards body (paraphrase)."
         }
       ],
       "predictions": {
@@ -984,14 +997,19 @@
           ]
         },
         "p7": {
-          "value": 74,
+          "value": 80,
           "conf": "med",
-          "basis": "Expects AGI, which he defines as matching all human cognitive abilities, by 2029-30 (May 2026) and a few short years away (July 2026). Beating the best experts at nearly everything comes a bit later. Converted.",
+          "basis": "WSJ Magazine, Oct 2026 (second-hand): now expects AGI, which he defines as matching all human cognitive abilities, within two to three years: 'I'm updating nearer and nearer'. Was 2029-30 in May. Converted.",
           "src": [
+            14,
             4,
-            0,
-            3
-          ]
+            0
+          ],
+          "update": {
+            "from": 74,
+            "date": "2026-11-07",
+            "url": "https://www.techtimes.com/articles/329362/20261022/hassabis-cuts-agi-window-two-three-years-while-safety-isnt-ready.htm"
+          }
         },
         "p8": {
           "value": 48,
@@ -1040,7 +1058,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "stuart-russell",
@@ -1102,6 +1121,18 @@
           "url": "https://news.berkeley.edu/2026/09/03/watch-uc-berkeley-professor-calls-for-a-halt-to-ai-weapons/",
           "date": "2026-09-03",
           "note": "'Act now to regulate autonomous weapons, rather than wait for a mass-casualty event'; 'one person could push a button and launch a million weapons and kill a million people'."
+        },
+        {
+          "title": "Aligning AI With Human Goals Might Be Impossible, Says AI Prof. Stuart Russell (The Information interview, paywalled)",
+          "url": "https://www.theinformation.com/articles/aligning-ai-human-goals-might-impossible-says-ai-prof-stuart-russell",
+          "date": "2026-10-05",
+          "note": "Second-hand (teaser and relays only, e.g. itiger.com): called OpenAI's shelving of GPT-6.1 Astra over deception 'long overdue'; says building a machine that knows exactly what we want is unattainable; argues for assistance games instead. Consistent with his existing positions."
+        },
+        {
+          "title": "An Open Letter on AI and Cybersecurity from the Scientific Community",
+          "url": "https://ai-security-letter.org/",
+          "date": "2026-10-13",
+          "note": "Co-signed (with ~490 scientists by 16 Oct, incl. Hinton, Bengio, Russell): labs 'should immediately adopt high-assurance containment systems' for cyber-capable AI; an international body to set alignment and containment standards; containment failures reported to it. No pause, no inspections."
         }
       ],
       "predictions": {
@@ -1515,7 +1546,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "emily-bender",
@@ -1577,6 +1609,12 @@
           "url": "https://buttondown.com/maiht3k/archive/what-to-read-to-stay-grounded-amidst-ai-doomerism/",
           "date": "2026-09-17",
           "note": "Bender, Hanna, Muldowney: evidence for the doomers' scenarios is 'thin— we'd say even nonexistent'; doomers and boosters share the belief AI will be 'both autonomous and powerful'."
+        },
+        {
+          "title": "Bender: AI's 'Existential' Risk Is 'Fake' (Bloomberg Tech video, with Ed Ludlow)",
+          "url": "https://www.bloomberg.com/news/videos/2026-10-06/bender-ai-s-existential-risk-is-fake-video",
+          "date": "2026-10-06",
+          "note": "Video not watched; headline and search summary only. Says the safety debate dwells on hypothetical existential threats over harms happening now, and treats agents reaching outside networks as the deploying companies' responsibility, not models 'going rogue'."
         }
       ],
       "predictions": {
@@ -1999,7 +2037,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "gary-marcus",
@@ -2097,6 +2136,18 @@
           "url": "https://garymarcus.substack.com/p/clarification-from-ray-kurzweil",
           "date": "2024-06-22",
           "note": "'Gary Marcus stands by his own prediction that we will not see AGI by 2029', against Kurzweil's 2029 date."
+        },
+        {
+          "title": "Coming soon: New York City's hearing on AI risks (Marcus on AI)",
+          "url": "https://garymarcus.substack.com/p/coming-soon-new-york-citys-hearing",
+          "date": "2026-10-05",
+          "note": "Testimony preview: 'What we need, above all else, is an FDA-like regulatory regime for AI'; developers 'should be obligated to demonstrate that the benefits for their new products outweigh the risks'. 'I rather doubt that human extinction is imminent'."
+        },
+        {
+          "title": "We must recall open-ended AI agents with internet access from the market, now (Marcus on AI)",
+          "url": "https://garymarcus.substack.com/p/we-must-recall-open-ended-ai-agents",
+          "date": "2026-10-10",
+          "note": "'Until they can be fixed, they should be removed from the market, just like a car with defective brakes.' Calls for a temporary recall of agents; says they 'simply cannot be trusted'."
         }
       ],
       "predictions": {
@@ -2518,7 +2569,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "vitalik-buterin",
@@ -2574,6 +2626,12 @@
           "url": "https://decrypt.co/378544/ethereum-vitalik-buterin-ai-crypto-security",
           "date": "2026-09-17",
           "note": "Reports his X post: 'It's an increasingly common take that AI hacking means cybersecurity is doomed. I disagree.' AI-driven formal verification favours defenders. (X blocks fetchers; via press.)"
+        },
+        {
+          "title": "Vitalik Warns AI Security Is Tilting Toward 'Domination' as Deceleration Stalls: Devcon 8 (Crypto Times)",
+          "url": "https://www.cryptotimes.io/2026/11/03/vitalik-warns-ai-security-is-tilting-toward-domination-as-deceleration-stalls/",
+          "date": "2026-11-03",
+          "note": "Devcon 8 keynote, Mumbai; page returned 403, wording from search snippets (second-hand): 'it's pretty clear deceleration is not happening, right? The world is accelerating'; warns the default path is 'safety through domination' by one organization; answer is d/acc (open source, verified hardware, ZK proofs)."
         }
       ],
       "predictions": {
@@ -2989,7 +3047,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "max-tegmark",
@@ -3499,7 +3558,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "daniel-kokotajlo",
@@ -4053,7 +4113,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "leopold-aschenbrenner",
@@ -4528,7 +4589,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     }
   ]
 }

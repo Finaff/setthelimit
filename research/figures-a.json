@@ -96,6 +96,12 @@
           "url": "https://arxiv.org/abs/2511.10783",
           "date": "2025-11-13",
           "note": "MIRI institutional draft treaty (Scher, Abecassis, Barnett, Abeyta), not Yudkowsky's own text: US-China-led coalition, chip consolidation and verified use; 'would be technically sufficient to forestall the development of ASI if implemented today', but 'there does not yet exist the political will'."
+        },
+        {
+          "title": "Yudkowsky: South Korea's Monitoring Role Crucial in Superintelligent AI Race (SBS News, SBS D Forum 2026 keynote)",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008833029",
+          "date": "2026-11-06",
+          "note": "AI-translated SBS report of his 5 Nov 2026 Seoul keynote. Quote: 'we must cut off the sale of memory semiconductors to those attempting to develop AI that could lead to human extinction'. Treaty 'comparable to nuclear monitoring' and Korean compute tracking are the reporter's paraphrase. No number, no timeline."
         }
       ],
       "oneLiner": "Superhuman AI built with today's methods would kill everyone; the only sane response is a global, enforced halt.",
@@ -574,7 +580,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "andreessen",
@@ -1094,7 +1101,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "verdon",
@@ -1616,7 +1624,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "lecun",
@@ -1710,6 +1719,12 @@
           "url": "https://www.greaterwrong.com/posts/fKfNTkdqsckdMusTb/ng-and-lecun-on-the-6-month-pause-transcript",
           "date": "2023-04-09",
           "note": "Transcript of the April 2023 conversation with Andrew Ng. LeCun: 'Why slow down the progress of knowledge and science?'; a pause would serve no purpose 'other than reducing the knowledge that we could use'; 'I don't see the point of regulating research and development.'"
+        },
+        {
+          "title": "AI 'godfather' Yann LeCun has 'zero concerns' about human extinction, says Anthropic CEO Dario Amodei is 'deluded' (Fortune, Emily Forlini)",
+          "url": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
+          "date": "2026-10-01",
+          "note": "On the Sept 2026 rogue-agent incidents: 'Those agents are doing exactly what they've been asked to do... the sandboxes were leaky and horribly designed.' Not worried 'at all' about extinction (reporter's paraphrase). Calls 'open-source [models] are too dangerous' claims regulatory capture."
         }
       ],
       "oneLiner": "LLMs are a dead end, not a threat; the real danger is a few firms owning AI, so keep it open and build better systems.",
@@ -2162,7 +2177,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "hinton",
@@ -2287,6 +2303,18 @@
           "url": "https://www.scmp.com/tech/tech-trends/article/3319700/ai-experts-urge-us-china-collaboration-shanghai-conference",
           "date": "2025-07-26",
           "note": "World AI Conference, Shanghai. Page blocks fetchers; wording via search index: 'No country wants AI to take over'; cites US-Soviet cooperation against nuclear war; proposes an international network of AI safety institutes. Pessimistic that weapons makers will slow down or collaborate."
+        },
+        {
+          "title": "Hinton expects an AI 'Chornobyl' this year or next, Guardian reports (Resultsense, relaying The Guardian, 3 Nov 2026)",
+          "url": "https://www.resultsense.com/news/2026-11-04-hinton-guardian-chornobyl-ai-warning/",
+          "date": "2026-11-03",
+          "note": "Second-hand (Guardian page not fetchable; original https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai). 'either later this year or next year we'll see Chornobyl'; 'we would have been better off never developing it' (hedged with 'it might be'); wants an independent body to get 'very good statistical evidence' that benefits outweigh harms before launch."
+        },
+        {
+          "title": "An Open Letter on AI and Cybersecurity from the Scientific Community",
+          "url": "https://ai-security-letter.org/",
+          "date": "2026-10-13",
+          "note": "Co-signed (with ~490 scientists by 16 Oct, incl. Hinton, Bengio, Russell): labs 'should immediately adopt high-assurance containment systems' for cyber-capable AI; an international body to set alignment and containment standards; containment failures reported to it. No pause, no inspections."
         }
       ],
       "oneLiner": "Superintelligence is coming within a decade and could replace us; don't stop building, but slow down and regulate now.",
@@ -2759,7 +2787,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "bengio",
@@ -2859,6 +2888,18 @@
           "url": "https://www.abc.net.au/news/2023-07-15/whats-your-pdoom-ai-researchers-worry-catastrophe/102591340",
           "date": "2023-07-15",
           "note": "'I got around, like, 20 per cent probability that it turns out catastrophic.' Inputs per the article: 50% that AI reaches human-level capabilities within a decade, and over 50% that AI or humans turn it against humanity at scale; he thinks the chances of holding off such attacks are good."
+        },
+        {
+          "title": "If you prioritize safety, leave frontier AI companies (Transformer op-ed)",
+          "url": "https://www.transformernews.ai/p/yoshua-bengio-if-you-prioritize-safety-leave-frontier-ai-companies",
+          "date": "2026-10-08",
+          "note": "'We need to slow down. No level of risk of catastrophe is acceptable.' 'Safety efforts at the companies are not sufficiently slowing a dangerous race.' Cites the 1946 Baruch plan, 'undone by a race that neither side would step out of first'. No number, no timeline."
+        },
+        {
+          "title": "An Open Letter on AI and Cybersecurity from the Scientific Community",
+          "url": "https://ai-security-letter.org/",
+          "date": "2026-10-13",
+          "note": "Co-signed (with ~490 scientists by 16 Oct, incl. Hinton, Bengio, Russell): labs 'should immediately adopt high-assurance containment systems' for cyber-capable AI; an international body to set alignment and containment standards; containment failures reported to it. No pause, no inspections."
         }
       ],
       "oneLiner": "AI agents already lie and self-preserve; build non-agentic 'Scientist AI', regulate like nuclear, don't gamble on luck.",
@@ -3319,7 +3360,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     },
     {
       "id": "altman",
@@ -3448,6 +3490,18 @@
           "url": "https://techcrunch.com/2026/07/28/sam-altman-is-ready-to-decelerate/",
           "date": "2026-07-28",
           "note": "On a podcast with Patrick O'Shaughnessy: 'We may have to pace the rate of AI development', without 'regulatory capture for anyone' and without it feeling 'like collusion among the frontier labs'; prompted by the Hugging Face security incident."
+        },
+        {
+          "title": "Can superintelligence ever be controlled? Sam Altman on AI safety, doomsday scenarios, and OpenAI's delayed IPO (Fortune, Alyson Shontell)",
+          "url": "https://fortune.com/2026/10/05/can-superintelligence-be-controlled-sam-altman-openai-ai-safety-doomsday-risk-delayed-ipo/",
+          "date": "2026-10-05",
+          "note": "'We have not solved alignment.' 'We need to act such that we are not taking any of those numbers of risk.' Calls a 10 % chance of AI killing everyone by 2030 unacceptable (paraphrase); says OpenAI pauses when capabilities outpace safety. No number of his own."
+        },
+        {
+          "title": "Altman Tells OpenAI Staff of Three AI Endgames, Favors IAEA (AI Weekly, relaying The Information of 19 Oct 2026)",
+          "url": "https://aiweekly.co/alerts/altman-tells-openai-staff-of-three-ai-endgames-favors-iaea",
+          "date": "2026-10-19",
+          "note": "Second-hand, internal remarks via people familiar (The Information is paywalled; also Forbes 22 Oct). Three endgames: an IAEA-style inspector auditing frontier labs and monitoring compute (which he reportedly favours), a CERN-like merger of labs, or one firm disabling rivals' GPUs ('terrible')."
         }
       ],
       "oneLiner": "Superintelligence is near and mostly wonderful; keep building, pace the frontier, coordinate so no one loses control.",
@@ -3572,13 +3626,19 @@
           ]
         },
         "s4": {
-          "value": 50,
+          "value": 55,
           "conf": "med",
-          "basis": "'The world may need something like an IAEA'; but he has not endorsed binding limits on training runs since 2023.",
+          "basis": "Reportedly told staff (Oct 2026, via The Information, second-hand) he favours an IAEA-style inspector that audits frontier labs and monitors compute; still no public call for treaty limits on training.",
           "src": [
+            21,
             6,
             1
-          ]
+          ],
+          "update": {
+            "from": 50,
+            "date": "2026-11-07",
+            "url": "https://aiweekly.co/alerts/altman-tells-openai-staff-of-three-ai-endgames-favors-iaea"
+          }
         },
         "s5": {
           "value": 70,
@@ -3924,7 +3984,8 @@
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
-      "v8": "2026-10-09"
+      "v8": "2026-10-09",
+      "weekly": "2026-11-07"
     }
   ]
 }

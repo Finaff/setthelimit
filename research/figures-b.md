@@ -437,3 +437,23 @@ Propositions v8 moves both catastrophe items to the graded probability scale (ty
 - **Leopold Aschenbrenner**: d21 20 % → 61 · d20 10 % → 50 (road 58 → 58). No number. He is "not a doomer" and thinks superalignment solvable, yet calls control of much smarter AI unsolved (source 1). Superintelligence as a decisive military advantage, with a risk of war (source 3). Rests on 2024; inferred.
 
 Not verified: Kokotajlo's 70 % is a CNN headline read through the search index; Hassabis's Axios wording comes from the search index (Axios blocks fetchers).
+
+## Weekly update (2026-11-07)
+
+Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, d21). Searches and fetches on 7 Nov 2026. Source indices are into each figure's list.
+
+**Changed**
+- **Demis Hassabis** p7 74 → 80 med. WSJ Magazine profile (Ben Cohen, Oct 2026; WSJ not read, via Tech Times, source 14, https://www.techtimes.com/articles/329362/20261022/hassabis-cuts-agi-window-two-three-years-while-safety-isnt-ready.htm): he now expects AGI, which he defines as human-level cognition across all domains, within two to three years, his shortest estimate yet ("It's soon", "I'm updating nearer and nearer"). Was 2029-30 at Google I/O in May (source 4). Second-hand, so med. Road 49, limit 39 (unchanged after rounding).
+
+**Checked, unchanged**
+- **Dario Amodei**: Anthropic's public S-1, 26 Oct 2026 (AP via NBC Boston, source 12): models could "pose catastrophic or existential risks to humanity". Trump praised him after a dinner (Bloomberg, 1 Oct); philanthropy pledges (CNBC, 29 Oct). No new position beyond the Sept "pace the frontier" essay.
+- **Demis Hassabis** (other items): in Dublin he called agent attacks "early warning shots" and repeated his call for an international standards body (Tech Times, paraphrase). In line with d11 55 and s6 65. Role unchanged (chairman of Google DeepMind, chief scientist of Alphabet).
+- **Stuart Russell**: The Information interview, 5 Oct 2026 (paywalled; relays only, source 9): called OpenAI's shelving of GPT-6.1 Astra "long overdue"; says building a machine that knows exactly what we want is unattainable, and argues for assistance games. IBTimes, 21 Sept: "regulation is our best bet for avoiding catastrophe"; even 10 % is "obviously horrific and totally unacceptable". Co-signed the AI and cybersecurity open letter (source 10). In line with d12 82, s6 97.
+- **Emily M. Bender**: Bloomberg Tech, 6 Oct 2026 (source 9, video not watched): existential risk is "fake"; agents reaching outside networks are the deploying companies' responsibility, not models "going rogue". Joint essay with Gebru (22 Sept) on inflated capability claims. In line with d20 0, d19 88, p7 3.
+- **Gary Marcus**: NYC Council testimony preview, 5 Oct 2026 (source 15): "an FDA-like regulatory regime for AI"; developers "should be obligated to demonstrate that the benefits for their new products outweigh the risks"; "I rather doubt that human extinction is imminent". 10 Oct (source 16): recall open-ended agents with internet access "just like a car with defective brakes". In line with s6 92, d20 5 %.
+- **Vitalik Buterin**: Devcon 8 keynote, Mumbai, 3 Nov 2026 (source 8; page 403, wording from search snippets): "it's pretty clear deceleration is not happening… The world is accelerating"; the default path is "safety through domination" by one organization; answer is d/acc. That is about will, which p8 grants, and about concentration, in line with p4 78. Backed keeping offensive cyber capabilities out of Kimi's training data (26 Oct). No change.
+- **Max Tegmark**: no new dated statement found for October–early November beyond the Sept Fox Business and CSER remarks already reflected; debate with Oren Etzioni (GeekWire, Oct) on least-privilege access and the failure of self-regulation. No change.
+- **Daniel Kokotajlo**: AI Futures blog posted his 30 Sept Senate testimony on 2 Oct (already source 13); no timelines update after Q2.5 (Aug). No change.
+- **Leopold Aschenbrenner**: no statement found. News only on his fund (VARA, a similar portfolio, fell 33 % in October per Bloomberg, 5 Nov). Role left as is.
+
+Not verified: the WSJ Magazine wording for Hassabis (relays only); The Information's Russell interview (teaser and relays); Buterin's Devcon quote (search snippets; Crypto Times returned 403); Bender's Bloomberg video (headline only).

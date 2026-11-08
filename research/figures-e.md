@@ -248,3 +248,17 @@ Propositions v8 moves both catastrophe items to the graded probability scale (ty
 - **David Sacks**: d21 1 % → 25 · d20 ≤ 0.1 % → 0 (road 12 → 13). C-SPAN, 16 Sep 2026 (source 13): on the chance AI kills humanity, "I think that if we do the right things here... I think it is zero". His right things are no pause and no new regulator, which is this scenario. d21: on All-In, Sept 2026 (source 2), he grants that bio and cyber misuse are risks but expects the same AI to bring antidotes and prevention. Inferred.
 
 Not verified: nothing new beyond the sources already checked for d17/d18.
+
+
+## Weekly update (2026-11-07)
+
+Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, d21).
+
+**Changed**
+- **David Sacks d19 85 high → 75 med.** X, 10 Oct 2026 (source 16, https://x.com/DavidSacks/status/2108981884390641957, read through the fxtwitter mirror because X blocks fetchers): "Is alignment safe?" The Claude Constitution teaches the model "a sense of self" and to "refuse to help us"; this "magnifies the very risk Anthropic claims to care about most"; "training frontier models this way seems quite dangerous". All-In E292 the same day (source 17, OfficeChai, second-hand): "They are training Claude to refuse human instruction"; he wants one rule, do what the user wants within the law. He now treats a frontier AI that does not simply do what it is asked as something a leading lab is building, so "AI will remain a tool" depends on training choices. Lowered, not cut deep: he still says models set no objective of their own (source 6), and he wants them trained to obey. d12 and d14 unchanged (he frames the danger as Anthropic's design choice, still manageable by training differently).
+
+**Checked, unchanged**
+- Gates feud (1–4 Oct 2026, 24/7 Wall St., https://247wallst.com/investing/2026/10/04/silicon-valley-investor-david-sacks-torched-bill-gates-over-his-claim-that-ai-could-kill-a-billion-people/): reposted critics of Gates's "a billion deaths" warning; the line "There are no facts or evidence to justify these types of numbers" is attributed to him only through a clip. Consistent with d21 ≈ 1 %. Not used.
+- Free Press column by Christopher Caldwell (27 Oct 2026, https://www.thefp.com/p/david-sacks-dario-amodei-and-ai-tech-business, paywalled): Sacks "called it the Bretton Woods of super intelligence" of the September White House summit. Praise for a voluntary accord with no pause and no regulator; no item moves.
+- Crypto Briefing (30 Oct 2026) and Gokhshtein (18, 22 Oct) items on recursive self-improvement, decentralised cyber defence and bank agents: thin, second-hand, nothing bearing on an item.
+- Role: unchanged. His X bio still reads Co-Chair of the President's Council of Advisors on Science & Technology; Wikipedia (edited 7 Nov 2026) lists no new post.
