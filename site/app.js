@@ -55,7 +55,8 @@
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const uid = () => Math.random().toString(36).slice(2, 10);
   const SITE = 'Set the Limit';
-  const STAMP = (STR.__meta && STR.__meta.stamp) || 'September 2026';
+  /* "As of <month year>" follows the date of the Why-now facts, so the weekly update moves it without a code change */
+  const STAMP = String(CTX.asOf || '').replace(/^\d{1,2}\s+/, '') || 'September 2026';
   const AGREE_BAND = 20; // within 20 points = "you agree"
 
   // ---------- state ----------

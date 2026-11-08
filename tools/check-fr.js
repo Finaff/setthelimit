@@ -32,7 +32,7 @@ keys.forEach((k) => {
 });
 const extraKeys = Object.keys(FR).filter((k) => k !== '__meta' && !keys.includes(k));
 if (extraKeys.length) fail('keys not in ui-strings.en.json: ' + extraKeys.join(' | '));
-if (!FR.__meta || FR.__meta.stamp !== 'septembre 2026') fail('__meta.stamp');
+/* the date stamp now comes from site/lang/context.fr.js (asOf), checked below */
 console.log(`fr.js: ${keys.length} keys checked, ${Object.keys(FR).length - 1} present; identical to key (whitelisted): ${same.join(', ')}`);
 
 // ---- 2. propositions
