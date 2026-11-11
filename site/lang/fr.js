@@ -373,5 +373,6 @@ window.STL_STRINGS_FR = {
  "How capable AI will become, and how soon.": "À quel point l’IA deviendra capable, et à quelle échéance.",
  "How much risk of catastrophe is worth accepting in exchange for what AI could bring.": "Le risque de catastrophe qu’il vaut la peine d’accepter en échange de ce que l’IA pourrait apporter.",
  "Whether a slowdown could be enforced, whether it would make AI safer, or whether rival countries would simply take the lead.": "Si un ralentissement pourrait être imposé, s’il rendrait l’IA plus sûre, ou si les pays rivaux prendraient simplement les devants.",
- "Who should decide the pace: governments and international treaties, or the AI companies and the market.": "Qui doit décider du rythme : les États et les traités internationaux, ou les entreprises d’IA et le marché."
+ "Who should decide the pace: governments and international treaties, or the AI companies and the market.": "Qui doit décider du rythme : les États et les traités internationaux, ou les entreprises d’IA et le marché.",
+ "My result": "Mon résultat"
 };
