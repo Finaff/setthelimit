@@ -355,3 +355,34 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 
 - **Scott Alexander**: no change. New posts read: "The Specter Of Neuralese" (24 Sep, https://www.astralcodexten.com/p/the-specter-of-neuralese: proposes voluntary taboos on neuralese recurrence, which "might stick even without strong government action"; notes leaders agreed to "pace the frontier"); "An Open Letter To Steven Pinker On AI" (6 Oct, https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on): "I've previously said that I think there's about a 25-30% chance that AI drives humanity extinction", with no time frame and unconditional; wants to "give scientists the time and resources they need to solve the alignment problem" (Plan A). That is consistent with d20 ≈ 35 % (full speed, no new limits, so above his unconditional number), so d20/d21 stay. "Against Against Handover" (20 Oct, https://www.astralcodexten.com/p/against-against-handover) defends handing control to a confirmed-aligned AI and stresses the danger of relying on "the benevolence of its human wielders"; it assumes alignment, so it does not move p4 (misalignment stays his main worry). Links For October 2026 (https://www.astralcodexten.com/p/links-for-october-2026) reports the AI Futures Project's call to pause now without endorsing it. Not verified: whether the 25–30 % is a revision of his June 20 % or a restatement of an older number (he links an earlier post).
 - **Steven Pinker**: no change. Conspicuous Cognition podcast with Dan Williams and Henry Shevlin (7 Oct 2026, AI-tidied transcript, https://www.conspicuouscognition.com/p/steven-pinker-on-ai-doom-and-consciousness): it is "a non sequitur to say it'll wanna dominate us, wipe us out"; concedes "cyber sabotage, use in creating bioweapons by human actors"; wants "testing and precaution", "tested the living daylights out of it"; an AI harming someone as an unforeseen sub-goal would make him "much more worried" but he suspects it "isn't gonna happen". X, 27–28 Sep (second-hand via search snippets): no moment at which "superintelligence" arrives; AI will "never be omniscient". All consistent with d20 0, d21 33, d19 85, d11 85, p7 15. He has not answered Alexander's 6 Oct reply; the Manifold market on a 2026 debate stood at 9 %.
+
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026.
+
+**Scott Alexander** — changed: none.
+
+- "AI Company Employees Should Unionize" (12 Nov, https://www.astralcodexten.com/p/ai-company-employees-should-unionize): staff unions at two labs "could negotiate the beginnings of a pause deal", and a government could make it "part of a future international deal". AI that improves itself "could start making them obsolete as soon as next year". Fits s4 85 and s8 92. The date is about AI researchers' jobs and has no odds, so p7 stays.
+- "The AI Forecasting Agenda" (19 Nov, https://www.astralcodexten.com/p/the-ai-forecasting-agenda): he expects AI forecasters to match the best human ones by the end of the year. That is one skill, so p7 stays.
+- "Anima, Bicameral" (25 Nov, https://www.astralcodexten.com/p/anima-bicameral): "A misaligned AI would prioritize AI values over human values for the same reason that sharks prioritize shark values." No odds, so d12 stays.
+- Open Thread 462 (1 Dec, https://www.astralcodexten.com/p/open-thread-462): calls Governor Newsom's AI recommendations "a good start" and is "most excited" about a cap on the speed of automated AI research, which he says Anthropic "sort of kind of endorsed in principle". The governor's page (https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/) lists outside testing and emergency shutdown, but no regulator approval before release. So s6 stays at 60.
+- Same thread, on Pinker's reply: "I don't feel like we've made progress so far". He has not decided whether to answer.
+- Role: unchanged.
+- Not found: a comment on Anthropic's delay itself, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
+
+**Steven Pinker** — he answered Alexander's 6 Oct letter: "Will We All Go Together When We Go?" (Quillette, 23 Nov 2026, source 16, read). Four values changed. All four rest on one passage. It lists training caps, "slowing all development across the board", a treaty to ban superintelligence, mass resignations and a long global pause, then says: "These measures are blunt, probably unenforceable, almost certainly unattainable, and in some cases counterproductive", and "none of them clearly makes any particular system safer".
+
+- **s4 15 low → 8 med.** His first direct words on a treaty. Not high, because he does not mention inspections.
+- **p8 40 low → 28 med.** "Probably unenforceable". A moderate cut, because he does not discuss a joint decision by all the AI powers.
+- **p9 45 low → 32 med.** None of the measures clearly makes a system safer. Not lower, because he faults careless releases (source 15).
+- **s13 65 low → 72 med.** He now rejects slowing down across the board in his own words. Not higher, because he still wants several safeguards.
+
+Checked, unchanged:
+- **d20 0**: p(doom) figures without a deadline "are not forecasts but moods with decimal points".
+- **d21 33 (2 %)**: AI "could lower the barriers to making biological weapons" and "can supercharge cyberattacks, fraud, and disinformation". No number.
+- **s6 35**: he lists liability, accident reports, outside audits, "Licensing and least-privilege access" for agents, air gaps, kill switches and DNA screening. No regulator approval before release.
+- **p2 30, p6 60**: "wrenching changes to many professions", but "no hints" that mass unemployment has begun.
+- **s15 3, s8 12**: consistent.
+- Role: unchanged. Not found: any reaction to Anthropic's delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
+- Reading note: the page was read through a tool that returns short extracts. The key passage came back with the same wording several times.

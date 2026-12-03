@@ -581,7 +581,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "andreessen",
@@ -656,6 +656,12 @@
           "url": "https://tech.yahoo.com/ai/articles/crossed-3-months-ago-a16zs-192500648.html",
           "date": "2026-06",
           "note": "Current frontier models 'as smart as a person'; '99% of the time, the answer that I'm getting from the AI… is better than I would get from talking to basically almost any expert'. Dismisses job-loss fears."
+        },
+        {
+          "title": "Marc Andreessen tells the Fed that utopians and doomers will both be disappointed (Fortune)",
+          "url": "https://fortune.com/2026/11/17/andreessen-fed-task-force-ai-productivity-baumol-cost-disease-warsh/",
+          "date": "2026-11-17",
+          "note": "Fed conference, San Francisco, 16 Nov 2026. Quotes: 'the technology will simply not get rolled out'; 'the AI revolution is not going to, you know, destroy all the jobs'. Laws keep AI out of medicine and law (paraphrase)."
         }
       ],
       "oneLiner": "AI is math built and run by people; the real risks are stagnation, cartels and China winning, not runaway machines.",
@@ -865,18 +871,18 @@
           ]
         },
         "p2": {
-          "value": 62,
-          "conf": "low",
-          "basis": "Says frontier models crossed AGI in early 2026 and beat 'almost any expert' 99% of the time (Rogan, 2026), yet insists AI augments rather than replaces workers. Leans yes on capability.",
+          "value": 45,
+          "conf": "med",
+          "basis": "Nov 2026: the law keeps AI out of medicine and law, so 'the technology will simply not get rolled out' there, and it won't 'destroy all the jobs'. He still thinks AI can match experts.",
           "src": [
+            11,
             10,
-            9,
-            7
+            9
           ],
           "update": {
-            "from": 55,
-            "date": "2026-09-24",
-            "url": "https://tech.yahoo.com/ai/articles/crossed-3-months-ago-a16zs-192500648.html"
+            "from": 62,
+            "date": "2026-12-02",
+            "url": "https://fortune.com/2026/11/17/andreessen-fed-task-force-ai-productivity-baumol-cost-disease-warsh/"
           }
         },
         "p4": {
@@ -1102,7 +1108,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "verdon",
@@ -1625,7 +1631,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "lecun",
@@ -2178,7 +2184,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "hinton",
@@ -2788,7 +2794,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "bengio",
@@ -3361,7 +3367,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "altman",
@@ -3502,6 +3508,12 @@
           "url": "https://aiweekly.co/alerts/altman-tells-openai-staff-of-three-ai-endgames-favors-iaea",
           "date": "2026-10-19",
           "note": "Second-hand, internal remarks via people familiar (The Information is paywalled; also Forbes 22 Oct). Three endgames: an IAEA-style inspector auditing frontier labs and monitoring compute (which he reportedly favours), a CERN-like merger of labs, or one firm disabling rivals' GPUs ('terrible')."
+        },
+        {
+          "title": "People must remain in control of the future (OpenAI, Sam Altman and Greg Brockman)",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "date": "2026-11-30",
+          "note": "Quotes: 'We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future'; 'Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control'. The September pause had 'a real competitive cost'. Wants standards shared by the labs; names no regulator."
         }
       ],
       "oneLiner": "Superintelligence is near and mostly wonderful; keep building, pace the frontier, coordinate so no one loses control.",
@@ -3677,10 +3689,11 @@
           ]
         },
         "s8": {
-          "value": 65,
+          "value": 70,
           "conf": "med",
-          "basis": "X post, 14 Sep 2026: progress 'should be slower than it otherwise could be… Pacing will be well worth this cost'. Pacing, not a multi-year delay.",
+          "basis": "Nov 2026: would 'rather never build superintelligence' than lose human control; OpenAI paused training in September at a real cost. But still wants smarter AI and names no delay in years.",
           "src": [
+            22,
             10,
             8,
             3
@@ -3688,6 +3701,11 @@
           "audit": {
             "from": 55,
             "url": "https://www.businesstoday.in/technology/story/no-amount-of-us-pressure-should-justify-recklessness-sam-altman-backs-slow-frontier-ai-pace-555358-2026-09-14"
+          },
+          "update": {
+            "from": 65,
+            "date": "2026-12-02",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
           }
         },
         "s9": {
@@ -3799,14 +3817,20 @@
           ]
         },
         "d14": {
-          "value": 70,
+          "value": 62,
           "conf": "med",
-          "basis": "'We will get it right… I am very confident in our company's ability, our industry's ability, to do this safely' (Dreamforce, 15 Sep 2026), while calling loss of control 'unacceptable'.",
+          "basis": "Nov 2026: 'Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control.' Yet in Sept: 'We will get it right'.",
           "src": [
+            22,
             11,
             9,
             13
-          ]
+          ],
+          "update": {
+            "from": 70,
+            "date": "2026-12-02",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+          }
         },
         "d11": {
           "value": 72,
@@ -3985,7 +4009,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     }
   ]
 }

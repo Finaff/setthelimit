@@ -242,3 +242,6 @@
 - ROUTINE-WEEKLY.md + tools/weekly-health.sh created; first run done: Why-now to 7 Nov 2026 (6 added, 2 updated, 6 retired), 22 figures reviewed,
   3 predictions changed (Altman s4 50→55, Hassabis p7 74→80, Sacks d19 85→75). Header date stamp now follows the Why-now asOf. Report:
   research/weekly/2026-11-07.md. Deployed.
+
+## 2026-12-02 (weekly routine)
+- Why-now to 2 Dec 2026 (14 facts), 22 figures reviewed, 10 predictions changed (Altman d14 s8, Amodei s6 s15, Andreessen p2, Kokotajlo p7, Pinker s4 p8 p9 s13), Musk role line (SpaceXSI). Report: research/weekly/2026-12-02.md. Deployed.

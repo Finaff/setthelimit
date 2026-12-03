@@ -8,7 +8,7 @@
     {
       "id": "elon-musk",
       "name": "Elon Musk",
-      "role": "CEO of SpaceX, which absorbed his AI lab xAI in February 2026 (its AI division, maker of Grok, was renamed SpaceXAI in July 2026); CEO of Tesla; OpenAI co-founder (as of Sept 2026)",
+      "role": "CEO of SpaceX, which absorbed his AI lab xAI in February 2026 (its AI division, maker of Grok, has been called SpaceXSI, for Super Intelligence, since October 2026); CEO of Tesla; OpenAI co-founder (as of Dec 2026)",
       "camp": "alarm-raiser who builds at full speed",
       "bio": "Co-founded OpenAI in 2015, left in 2018 and lost his suit against it in May 2026. Signed the 2023 pause letter 'for the record', expecting no one to pause, backed California's SB 1047, then founded xAI, built Colossus and folded it into SpaceX. He puts a bad outcome at 10-20%, expects AI to outthink all of humanity by about 2031 and doubts humans will stay in charge, yet says he would not press a stop button. In Sept 2026 he answered Amodei's call to pace the frontier with 'Dario is right'. His safety recipe: a 'maximally truth-seeking' AI, and rival labs checking each other's models.",
       "oneLiner": "AI is riskier than nuclear weapons and can't be stopped, so build a truth-seeking one and let rival labs keep each other honest.",
@@ -102,6 +102,24 @@
           "url": "https://reason.com/2026/04/17/elon-musks-mistaken-call-for-a-universal-high-income/",
           "date": "2026-04-17",
           "note": "Quotes his X post: 'Universal HIGH INCOME via checks issued by the Federal government is the best way to deal with unemployment caused by AI.'"
+        },
+        {
+          "title": "SpaceX: Form 10-Q for the quarter ended 30 September 2026 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "date": "2026-09-30",
+          "note": "Role only. Date is the end of the quarter. Names the 'Super Intelligence (“SI”) segment (formerly known as the AI segment)'. The name SpaceXSI does not appear in it."
+        },
+        {
+          "title": "X: Musk on the SpaceXSI name",
+          "url": "https://x.com/elonmusk/status/2106672603536712025",
+          "date": "2026-10-04",
+          "note": "Role only. Read through the fxtwitter mirror: 'Yes, we will make that change'. The post he answers was not shown; Reuters (via Wikipedia) says it was the change from SpaceXAI to SpaceXSI."
+        },
+        {
+          "title": "Grok developer documentation: release notes",
+          "url": "https://docs.grok.com/developers/release-notes",
+          "date": "2026-12-02",
+          "note": "Role only. The company's own pages call the maker of Grok 4.7 'SpaceXSI'."
         }
       ],
       "predictions": {
@@ -439,7 +457,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "mark-zuckerberg",
@@ -885,7 +903,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     }
   ]
 }

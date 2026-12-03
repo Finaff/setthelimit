@@ -90,6 +90,12 @@
           "url": "https://www.nbcboston.com/news/national-international/anthropic-files-biggest-ipo-ever-ceo-warns-risk-humanity-ai/4037427/",
           "date": "2026-10-26",
           "note": "Anthropic's public S-1 says its models could 'pose catastrophic or existential risks to humanity'. AP recalls his Sept essay: slowing down for 'an extra year or two' before critical capability levels. No new number or policy position."
+        },
+        {
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "date": "2026-11-30",
+          "note": "Five ideas for a law. Quotes: 'rigorous, mandatory testing by government agencies' or testers they license; 'The government should have the ability to block both commercial model releases and internal frontier training/deployments'; 'stopping or pausing AI development is both infeasible and undesirable'. Wait of 60 to 90 days before a new model helps build the next. Next model delayed at least six weeks."
         }
       ],
       "predictions": {
@@ -232,12 +238,18 @@
           ]
         },
         "s6": {
-          "value": 82,
+          "value": 88,
           "conf": "high",
-          "basis": "Models above a threshold 'should undergo mandatory testing by a qualified third party'; government should be able to block deployment.",
+          "basis": "Nov 2026: wants 'rigorous, mandatory testing' by government or licensed testers, and 'the ability to block both commercial model releases' and internal training or use.",
           "src": [
+            13,
             1
-          ]
+          ],
+          "update": {
+            "from": 82,
+            "date": "2026-12-02",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          }
         },
         "s7": {
           "value": 8,
@@ -400,14 +412,20 @@
           ]
         },
         "s15": {
-          "value": 40,
-          "conf": "low",
-          "basis": "Same value as s14. The narrowing gives him little: his cures come from general 'powerful AI', which s15 stops. Would prefer a slower world pace, but proposes 1-2 years, not ten.",
+          "value": 32,
+          "conf": "med",
+          "basis": "Nov 2026: 'stopping or pausing AI development is both infeasible and undesirable'. The button fixes the first part only. He wants waits of 60 to 90 days, not ten years.",
           "src": [
+            13,
             11,
             0,
             3
-          ]
+          ],
+          "update": {
+            "from": 40,
+            "date": "2026-12-02",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          }
         },
         "d18": {
           "value": 60,
@@ -513,7 +531,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "demis-hassabis",
@@ -1059,7 +1077,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "stuart-russell",
@@ -1547,7 +1565,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "emily-bender",
@@ -2038,7 +2056,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "gary-marcus",
@@ -2570,7 +2588,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "vitalik-buterin",
@@ -3048,7 +3066,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "max-tegmark",
@@ -3559,7 +3577,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "daniel-kokotajlo",
@@ -3653,6 +3671,12 @@
           "url": "https://www.techpolicy.press/senate-hearing-on-rogue-ai-securing-the-homeland-against-ai-agent-attacks/",
           "date": "2026-09-30",
           "note": "Hearing 30 Sep 2026, transcript published 1 Oct. On a repeat of the Hugging Face incident 'with far more capable AI systems, we may not notice until it is too late'; quoting Selsam with approval, 'models will increasingly seem aligned even when they are not'; ~50% on superintelligence by end of 2028; 'I believe we should make it illegal' (recursive self-improvement, asked by Sen. Gallego); companies cannot be trusted to slow down on their own."
+        },
+        {
+          "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All (AI Futures Project)",
+          "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+          "date": "2026-11-10",
+          "note": "Co-author. His medians: superhuman AI researcher May 2027 ('50% chance of SAR by May 2027'); AI that beats top experts Sept 2027, from late 2028 (chart caption). Biggest evidence: METR's report on Anthropic, which he does not fully trust."
         }
       ],
       "predictions": {
@@ -4056,14 +4080,20 @@
           ]
         },
         "p7": {
-          "value": 88,
-          "conf": "high",
-          "basis": "Aug 2026 medians: top-expert-dominating AI (TED-AI, as good as top experts at virtually all cognitive tasks) Nov 2028, superintelligence Mar 2029, if things go as fast as feasible. Even with slowdowns, 2035 is far out.",
+          "value": 92,
+          "conf": "med",
+          "basis": "Nov 2026, with co-authors: 'all of us forecast' that a superhuman AI researcher 'will likely arrive at some point in 2027'. His own later date for beating top experts was read in a summary only.",
           "src": [
+            14,
             3,
             13,
             0
-          ]
+          ],
+          "update": {
+            "from": 88,
+            "date": "2026-12-02",
+            "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+          }
         },
         "p8": {
           "value": 70,
@@ -4114,7 +4144,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "leopold-aschenbrenner",
@@ -4590,7 +4620,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     }
   ]
 }

@@ -262,3 +262,16 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 - Free Press column by Christopher Caldwell (27 Oct 2026, https://www.thefp.com/p/david-sacks-dario-amodei-and-ai-tech-business, paywalled): Sacks "called it the Bretton Woods of super intelligence" of the September White House summit. Praise for a voluntary accord with no pause and no regulator; no item moves.
 - Crypto Briefing (30 Oct 2026) and Gokhshtein (18, 22 Oct) items on recursive self-improvement, decentralised cyber defence and bank agents: thin, second-hand, nothing bearing on an item.
 - Role: unchanged. His X bio still reads Co-Chair of the President's Council of Advisors on Science & Technology; Wikipedia (edited 7 Nov 2026) lists no new post.
+
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026.
+
+**Changed:** none.
+
+- **David Sacks** on Anthropic's 30 Nov essay (X, 30 Nov, https://x.com/DavidSacks/status/2127475954708557835, read through the fxtwitter mirror): the bill text Anthropic shows Congress covers models above 10^25 FLOPs (units of training computing), while today's top models use about 10^27. "That's not a 2× gap. It's a 100× gap." Small firms would bear the costs, so "the regulatory capture could not be more obvious" (2paragraphs, https://2paragraphs.com/2026/12/david-sacks-slams-anthropic-ceos-ai-speed-limit-proposal-the-regulatory-capture-could-not-be-more-obvious/). Fits s6 4, p4 92 and s11 92. He does not comment on the training delay itself.
+  - Missing context, per OfficeChai: Anthropic's framework also requires large AI revenue or research spending, so small firms would probably not be covered.
+- All-In, mid-Nov (ZeroHedge, second-hand, https://www.zerohedge.com/ai/was-jensen-taken-out-over-open-source-sacks-says-anthropics-safetyist-allies-want-all-models-and): "They want all the models and all the chips to be controlled by the government." Fits p4 92 and s11 92.
+- Not found: any comment on the Trump–Xi meeting, California's suit, the SAFE AI Act draft or the Riemann hypothesis proof made with AI. The transcript of All-In's 20 Nov episode refused our reader.
+- Role: no change found. We have no new check of his own pages.

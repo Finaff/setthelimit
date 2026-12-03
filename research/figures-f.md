@@ -317,3 +317,33 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 - Q3 2026 earnings call, 21 Oct 2026 (transcript, https://www.fool.com/earnings/call-transcripts/2026/10/21/meta-meta-q3-2026-earnings-call-transcript/): "we will be able to build super intelligence through scaling" (no date); "putting the power of personal superintelligence in everyone's hands… with individual empowerment as the source of prosperity, and balance of power is the foundation for safety"; Meta shipped "2 open weights models with Muse Glimmer and Muse Spark Open" while its frontier Muse models stay proprietary. Consistent with p7 80, p4 85, s11 75; nothing on slowing, the White House accord, auditors or regulation.
 - Crypto Briefing (12 Oct 2026, https://cryptobriefing.com/zuckerberg-meta-ai-frontier-rejects-slowdown/) says he "expanded" on his rejection of a coordinated slowdown in interviews "around October", but names none and quotes nothing; no primary source found. The September NBC interview (source 12) remains the latest primary statement.
 - Role: unchanged.
+
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026.
+
+### Elon Musk
+
+**Changed:** no prediction. **Role line changed** (English and French).
+
+- **Name of the AI division: settled.** The division is now SpaceXSI (SI for Super Intelligence). Primary sources:
+  - Musk on X, 4 Oct (source 16): "Yes, we will make that change".
+  - Grok's own documentation (source 17): "SpaceXSI's frontier model for coding".
+  - SpaceX's quarterly report to the SEC (source 15): the "Super Intelligence ('SI') segment (formerly known as the AI segment)". It does not use the name SpaceXSI.
+- X, 22 Nov (Martin Cid Magazine, second-hand, https://www.martincid.com/technology-sv/tech-ai/elon-musk-superintelligence-claude-riemann-hypothesis-proof/): "Unequivocal super intelligence has arrived. Welcome to the Singularity", about a proof of the Riemann hypothesis made with AI. p7 is already at 97.
+- Ron Baron interview (6 Nov, transcript at https://teslanorth.com/2026/11/07/elon-musks-full-ron-baron-interview-2026-tesla-spacex-starship-ai-and-more/): AI "probably doubles the productivity of white collar work"; "There will be universal high income". Nothing on risk, control, slowing down or rules. p2 stays at 95.
+- X, 29 Nov (Fortune, https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography): on a rumour that a lab broke RSA encryption, "I've heard this from a few people." No item moves.
+- A 2 Dec post (AGI Hunt, third-hand) says "fatalistic resignation" about AI risk helped him sleep. Interviewer and recording date unknown. Not used.
+- Shenzhen, 18–19 Nov: he travelled with the US group; no AI comment found.
+- Not found: any reaction to Anthropic's 30 Nov delay, California's suit or the SAFE AI Act draft.
+
+### Mark Zuckerberg
+
+**Changed:** none.
+
+- No new statement of his own found.
+- Alexandr Wang, Meta's AI chief, posted on X on 22 Nov that "Superintelligence is arriving" and that it is "hard to imagine a world where humanity can maintain control over fully unconstrained recursive self-improvement" (AI improving itself without limits). He repeats Zuckerberg's earlier call for labs to use most of their computing to serve people (Al Jazeera, https://www.aljazeera.com/economy/2026/11/23/ai-superintelligence-arriving-warns-top-meta-executive ; Euronews, https://www.euronews.com/2026/11/23/we-should-not-be-okay-with-a-handover-of-society-to-ai-warns-metas-ai-boss). These are Wang's words, so nothing moves.
+- Wikipedia says Meta "supports an immediate ban on recursive self-improvement". The article it cites (Euronews, read) does not say that. Not used.
+- Not found: any reaction to Anthropic's 30 Nov delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
+- Role: no change found.

@@ -227,3 +227,18 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 **Changed:** none.
 
 - **Sam Harris**: no new statement found that moves an item. Episodes in the period: #495–#501; the only AI episode is #499 "The Birth of AGI" with Kevin Roose (20 Oct 2026, https://www.samharris.org/podcasts/making-sense-episodes/499-the-birth-of-agi). Free-portion transcript (https://podscripts.co/podcasts/making-sense-with-sam-harris/499-the-birth-of-agi, no speaker labels, so attributions inferred from context): Harris finds it "shocking" that builders put extinction risk "somewhere in the double digits", says the public would think Trinity scientists who gave a 10–25 % chance of igniting the atmosphere were "nuts", that labs "seem to have forgotten many of their safety concerns", and that "People who serve food in the Open AI cafeteria have to go through more permits and inspections". All consistent with s6 72, s8 85, d20/d21 as they stand; no number of his own, so d20/d21 stay low. #498 (14 Oct, with Jaron Lanier) lists "tech leaders' capitulation to Trump" but no AI topic. Not verified: the paywalled remainder of #499.
+
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026.
+
+**Changed:** none.
+
+- **Sam Harris**: no new statement that moves an item. Episodes #502–#506 came out in the period. The only one with AI in it is #503, "More From Sam: AI Takeover Odds…" (19 Nov). We read it only through a Shortform summary, so everything here is second-hand (https://www.shortform.com/podcast/episode/making-sense-with-sam-harris-2026-11-19-episode-summary-503-more-from-sam-ai-takeover-odds-podcast-bros-spidey-sense-and-more):
+  - He calls the race between labs a "suicide race toward the brink" and says Congress has passed no AI rules.
+  - He says builders often give double-digit odds of extinction. The 10 % takeover figure is Paul Christiano's. Harris gives no number of his own, so d20 and d21 stay low confidence.
+  - He thinks AI disasters will probably come before the public and government understand the threat. This could be read as warning signs (d11) or as signs that come too late, so d11 stays at 30.
+- Not found: any reaction to Anthropic's delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
+- Not verified: the episode itself (the transcript site did not answer) and the paywalled part.
+- Role: unchanged.

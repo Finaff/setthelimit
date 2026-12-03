@@ -219,3 +219,54 @@ Checked 7 Nov 2026 for the period 1 Oct – 7 Nov (five weeks) with web search a
 - **China.** Draft export controls (16 Oct) on 23 AI technologies including model weights, agents and computing clusters, framed as keeping AI "under human control" (Reuters via ITV and The Next Web; draft, open for comment). Party and State Council guidelines (9 Oct) call for AI to be "safe, reliable and controllable" (Reuters). Left out for space.
 - **Other.** Several US states sued OpenAI over ChatGPT safety (AP, Oct); Anthropic's IPO prospectus lists catastrophic AI risk and government hostility as business risks (Reuters, 2 Oct); Anthropic's planned November IPO; Microsoft's MAI-DxO diagnosis study in *Science* (83% vs 36% for generalist physicians on hard cases); OpenAI, Google, Microsoft and Anthropic agreed a shared robots.txt token for AI-training opt-out. None bears directly on the speed question, or they are routine.
 - Model releases this period (routine): Claude Haiku 5.5, GPT-6.1 Terra, Gemini 4 Argon, Meta Muse Wonder, Mistral Large 4 weights, Kimi K3.1 Pro.
+
+## Update 2 Dec 2026
+
+Covers 7 Nov – 2 Dec 2026. Checked on 2 Dec with web search and direct page reads. *(snippet)* means we saw the fact only in search results. *(403)* means the page refused our reader. The strip stays at **14 facts**. The first three are Anthropic's delay, the Trump–Xi meeting and California's suit against OpenAI. The rest run newest first. Facts kept from November were reworded in plainer language.
+
+### Added (7)
+
+1. **Anthropic delays training; OpenAI asks for limits (30 Nov).** Dario Amodei's essay (read: https://darioamodei.com/post/we-must-pace-the-frontier-part-2): "We therefore delayed the pretraining of our next model by at least six weeks, from November to January." No incident caused it. Anthropic will also wait 14 days before using a new frontier model for capabilities research. He asks for a law with a 60–90 day wait before a much stronger model can help build the next one. Critics at CivAI call this too fast, and LawAI's Charlie Bullock says Anthropic's lobbying does not match the essay (https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/). Smaller internal research goes on. CyberScoop describes the delay differently (release and staff use); the strip follows the essay. Altman and Brockman's post of the same day, "People must remain in control of the future", asks for "evolving limits" and names no enforcer (The Next Web, read: https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman ; OpenAI's own post not found). *Why:* two leading labs asked for limits on the same day, and one delayed its own training.
+2. **Trump and Xi in Shenzhen (19 Nov).** Trump at APEC: "So we oppose any form of globalist regulation or anything to control and stifle SI"; AI is "almost completely good" with "some bad elements" (AFP, https://www.dailysabah.com/business/tech/trump-says-us-against-globalist-regulation-of-ai-in-any-form/amp ; Euronews). Xi, per Xinhua and the foreign ministry's account: keep AI "under human control" and guard against safety risks (Euronews; China Daily, https://www.chinadaily.com.cn/a/202611/21/WS6b0138dbe4b03ebf8519ddd9.html). Trump afterwards: "we're going to do some joint guardrails", no details (China Daily). Bessent says the leaders agreed a human must be involved in military decisions that use AI; we found no Chinese confirmation, so it is not on the strip. He also said the dialogue and hotline details were still to be worked out (https://www.tovima.com/world/trump-xi-agree-on-human-role-in-military-ai-bessent-says/). *Why:* it updates the September deal and gives both governments' positions.
+3. **California sues OpenAI (16 Nov).** San Francisco Superior Court; public nuisance and unfair competition (read: the Attorney General's press release linked on the strip). The state wants court-ordered changes and the surrender of related profits; OpenAI's reply is from AP (https://www.wavy.com/news/national/ap-us-news/ap-california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/amp). *Why:* the subpoena has become a lawsuit.
+4. **SAFE AI Act discussion draft (2 Dec).** Reps. Jacobs (D), Maloy (R) and Beyer (D): https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319 (read). The outline came out on 19 Nov. Startups and academics are generally not covered. Not introduced. KFOX (read) says no federal AI bill has passed. *Why:* the main new federal proposal from both parties.
+5. **AI-assisted attack on encryption maths (1 Dec).** CNBC and MIT Technology Review (both read): a theoretical quantum attack on the maths behind ML-KEM and ML-DSA. It is far too costly to use today; experts expect it to improve, and they advise continuing the move to the new standards. *Why:* a new sign of what unreleased models can do. Both sides can cite it.
+6. **Paris Call (9 Nov).** The Élysée list on 2 Dec has 20 states and 11 companies and is still open (https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security). The Dutch page also names Japan, Sierra Leone and the UK *(snippet)*. No US, China, Google or Meta. CeSIA, which signed, notes there are no deadlines and no shared risk limits (The Next Web). *Why:* the main international text of the period.
+7. **China speeds up AI law (3 Nov).** The planning agency NDRC, via Bloomberg in the Taipei Times (read) and ForkLog (read). No draft law or date has been published. *Why:* China's own voice was missing. It falls just before the last run, which did not have it.
+
+### Updated (3)
+
+- **Outside access to labs.** Amodei's September call now sits with OpenAI's 16 Nov agreements with Apollo, METR, Transluce and Goodfire (read on openai.com). Apollo and Goodfire are paid; METR and Transluce are not.
+- **METR (5 Nov).** No newer finding. Added Google DeepMind's October report on Gemini 4 Argon: "no significant end-to-end acceleration of AI R&D, AI-driven or otherwise" (The Next Web, read: https://thenextweb.com/news/sergey-brin-gemini-recursive-self-improvement-safety-report ; the PDF was not opened). Its measured rate did rise, from 0.091 to 0.118 index points a month, which Google calls not statistically significant. Sergey Brin says self-improvement has begun at Google. A UK committee chair has asked for the unredacted METR report (newsletter; not checked further).
+- **Midterms.** Figures unchanged. "No federal law" moved to the SAFE AI Act entry. Crowell & Moring (17 Nov) confirms Democratic majorities in Congress.
+
+### Retired (still valid, kept here)
+
+- **OpenAI restarts training (Oct).** Old news. No later pause found. OpenAI's report list shows new reports on 12 and 18 Nov, about October incidents.
+- **Trump, "100% in favor of Super Intelligence" (6 Nov).** Replaced by his 19 Nov speech. Hassett's line goes with it.
+- **PHP2Shell (Oct).** Space; the encryption result is the newer cyber fact.
+- **Scientists' cybersecurity letter (13 Oct).** Space. Still 513 signatures on 2 Dec, no update on the page.
+- **Intelligence-explosion paper (28 Sept).** Space; METR and Google now give measurements.
+- **US–China channel (26 Sept).** Folded into the 19 Nov entry.
+- **Amodei's September essay** and **Hugging Face (July).** Folded into the outside-access and California entries.
+
+### Re-checked, unchanged
+
+White House accord (no new signatory found), CBS/YouGov poll, Claude Mythos 5, ESPAI and forecasters.
+
+### Checked, not added
+
+- **November US–China AI talks.** The Diplomat (25 Nov, *403*, snippet) says no dialogue took place between Bessent and He Lifeng in Shenzhen; one aggregator (read) says the same and names the G20 on 18–19 Dec as a possible next chance. Only one real outlet, so not on the strip. The earlier SCMP headline on a "first AI dialogue" concerns September.
+- **Nonprofits' lawsuit (12 Nov).** Public Citizen and three other groups ask a California court to halt more advanced models at five companies (read on citizen.org). Left out for space.
+- **Australia (10 Nov).** The government says it will pass binding rules and create a regulator for frontier AI (read on pm.gov.au). Left out for space.
+- **US chip rule (16 Nov).** Commerce limits remote access to advanced chips in third countries (read on bis.gov).
+- **Nvidia.** Jensen Huang resigned on 12 Nov; a newsletter links a filing that reinstates him on 22 Nov. Other results conflict. Not used.
+- **Hassabis (30 Nov or 1 Dec).** Backed the UK prime minister's call for a global pact on human control (*snippet*). He is now DeepMind's chair (*snippet*): for the figures step.
+- **Sanders (2 Dec).** Called AI a national emergency on the Senate floor (*snippet*, weak outlets).
+- **Polls.** Nothing solid fielded after the election. AP-NORC (24–28 Sept, *snippet*): about two-thirds say AI is moving too fast. A Blue Rose poll (58% for halting) could not be traced.
+
+### Balance
+
+The build-fast side could cite Trump in Shenzhen, OpenAI's reply to California, no threat from the encryption result, Google's "no significant" speed-up, China's support for openly shared AI, the White House accord, CBS (44% keep pace or speed up; 56% beat China) and the 0.38% forecast. Weak spot: no new poll or large economic gain was found for that side.
+
+- Check (2 Dec 2026): OpenAI's 30 Nov post by Altman and Brockman was found and read: https://openai.com/index/people-must-remain-in-control-of-the-future/ . It asks for 'evolving limits on how smart superintelligence becomes relative to people' and names no enforcer, as the strip says.

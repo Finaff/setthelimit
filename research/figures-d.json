@@ -431,7 +431,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     },
     {
       "id": "steven-pinker",
@@ -536,6 +536,12 @@
           "url": "https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/",
           "date": "2026-09-26",
           "note": "Declines Alexander's debate challenge; 'The dangers of AI are real, including bioterrorism, cyber-sabotage, and unconstrained agents'; wants oversight, liability, kill switches; 'sceptical of the prophecy that AI will murder every last human'."
+        },
+        {
+          "title": "Quillette: Will We All Go Together When We Go? (Pinker answers Alexander)",
+          "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+          "date": "2026-11-23",
+          "note": "Says training caps, slowing all development, a treaty banning superintelligence and a long pause are 'blunt, probably unenforceable, almost certainly unattainable, and in some cases counterproductive'. Prefers liability, accident reports, outside audits, kill switches."
         }
       ],
       "predictions": {
@@ -610,13 +616,18 @@
           ]
         },
         "s4": {
-          "value": 15,
-          "conf": "low",
-          "basis": "No statement on an AI treaty found. He sees the threat as chimerical, so a nuclear-style inspection regime would have nothing to guard against. Inferred from general stance.",
+          "value": 8,
+          "conf": "med",
+          "basis": "Nov 2026: a treaty to ban superintelligence, like training caps, is 'blunt, probably unenforceable, almost certainly unattainable'. He does not discuss inspections.",
           "src": [
-            4,
-            8
-          ]
+            16,
+            4
+          ],
+          "update": {
+            "from": 15,
+            "date": "2026-12-02",
+            "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
+          }
         },
         "s5": {
           "value": 50,
@@ -666,14 +677,19 @@
           ]
         },
         "s13": {
-          "value": 65,
-          "conf": "low",
-          "basis": "Opposes slowing out of doom fears, but never says 'as fast as we can': he wants testing, a safety culture and regulation that learns from accidents. Inferred from general stance.",
+          "value": 72,
+          "conf": "med",
+          "basis": "Nov 2026: slowing all development is 'blunt' and 'in some cases counterproductive'. But he never says 'as fast as we can': he wants liability, outside audits and kill switches.",
           "src": [
-            4,
-            8,
-            0
-          ]
+            16,
+            15,
+            8
+          ],
+          "update": {
+            "from": 65,
+            "date": "2026-12-02",
+            "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
+          }
         },
         "p2": {
           "value": 30,
@@ -836,22 +852,32 @@
           ]
         },
         "p8": {
-          "value": 40,
-          "conf": "low",
-          "basis": "No statement on enforcing an AI slowdown. He credits arms control with real successes but notes nuclear doom talk fed an arms race rather than disarmament. Near the middle. Inferred.",
+          "value": 28,
+          "conf": "med",
+          "basis": "Nov 2026: calls training caps, slowing all development and a long pause 'probably unenforceable'. That is a general doubt; he does not discuss the case where all the AI powers agree.",
           "src": [
-            15,
-            4
-          ]
+            16,
+            15
+          ],
+          "update": {
+            "from": 40,
+            "date": "2026-12-02",
+            "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
+          }
         },
         "p9": {
-          "value": 45,
-          "conf": "low",
-          "basis": "Safety comes from engineering: testing, oversight, accident investigations, kill switches, not from waiting. But he faults the breakneck, sometimes irresponsible release of LLMs, so a slower pace helps some. Inferred.",
+          "value": 32,
+          "conf": "med",
+          "basis": "Nov 2026: of slowing all development and the other sweeping measures, 'none of them clearly makes any particular system safer'. Safety comes from fixing each hazard. He still faults careless releases.",
           "src": [
-            15,
-            4
-          ]
+            16,
+            15
+          ],
+          "update": {
+            "from": 45,
+            "date": "2026-12-02",
+            "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/"
+          }
         },
         "d21": {
           "value": 33,
@@ -878,7 +904,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-11-07"
+      "weekly": "2026-12-02"
     }
   ]
 }

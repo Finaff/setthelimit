@@ -421,3 +421,22 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 - **Sam Altman** (other items): Fortune, 5 Oct 2026 (source 20): "We have not solved alignment"; calls a 10 % chance of AI killing everyone by 2030 unacceptable; says OpenAI pauses when capabilities outpace safety. X post, 4 Nov 2026 (press relays): people "should not cede control of the future to superintelligence, and that requirement should ultimately constrain AI progress". In line with s8 65, d14 70, p9 62. A "lighter-touch regulatory approach" quote attributed to a Politico interview could not be found; s6 not moved.
 
 Not verified: The Information's account of Altman's internal remarks (paywalled; relays only); the Guardian's exact wording for Hinton (relays only); the Andreessen "red-tape monsters" quote.
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026. Source numbers point into each figure's list. No role changed.
+
+**Changed**
+- **Marc Andreessen** p2 62 → 45 med. At the Fed's AI conference (16 Nov, Fortune, source 11) he said both utopians and doomers will be disappointed. Laws keep AI out of medicine and law, so "the technology will simply not get rolled out", and AI won't "destroy all the jobs". p7 stays at 80: he was talking about use, not ability.
+- **Sam Altman** d14 70 → 62 med. OpenAI post with Greg Brockman (30 Nov, source 22): "Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control".
+- **Sam Altman** s8 65 → 70 med. Same post: "We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future". It also says the September pause had a real cost. He still calls it "imperative to continue building smarter AI" and names no delay in years, so the move is small.
+
+**Checked, unchanged**
+- **Sam Altman**, other items: s6 stays at 50. The post wants labs to show safeguards before each new ability level, but says nothing about a regulator.
+- **Eliezer Yudkowsky**: via Zvi Mowshowitz, he is "not *against* pausing the next pretrain for six weeks" but doubts it helps. MIRI's "Do Not Accept" campaign (9–10 Nov) is the institute's, for a treaty. No new number or date.
+- **Guillaume Verdon**: signed the MisAnthropic Statement (18 Nov), which says Anthropic is making a "reckless attempt to amass power". Fits p4 92. No comment of his own found.
+- **Yann LeCun**: X post of 22 Nov (The Register, 24 Nov) says Amodei has always been "hyping the dangers" and calls it "medieval obscurantism". Fits s11 97. No new timeline.
+- **Geoffrey Hinton**: nothing new after the Guardian interview of 3 Nov. Only follow-up coverage and a Channel 4 film (12 Nov, not seen).
+- **Yoshua Bengio**: at the Barbados AI safety summit (23 Nov). Post of 24 Nov, via Digg: "International governance and open global dialogue are essential". Fits s4 85.
+
+Not verified: Bengio's post, Yudkowsky's remark and LeCun's post were read second-hand. No value rests on them.

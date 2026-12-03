@@ -457,3 +457,29 @@ Period searched: 1 Oct → 7 Nov 2026 (and mid-Sept onward for p7, p8, p9, d20, 
 - **Leopold Aschenbrenner**: no statement found. News only on his fund (VARA, a similar portfolio, fell 33 % in October per Bloomberg, 5 Nov). Role left as is.
 
 Not verified: the WSJ Magazine wording for Hassabis (relays only); The Information's Russell interview (teaser and relays); Buterin's Devcon quote (search snippets; Crypto Times returned 403); Bender's Bloomberg video (headline only).
+
+## Weekly update (2026-12-02)
+
+Period searched: 7 Nov → 2 Dec 2026. Source numbers point into each figure's list. No role changed.
+
+**Changed**
+- **Dario Amodei** s6 82 → 88 high. "We Must Pace the Frontier, Part 2" (30 Nov, source 13) asks for "rigorous, mandatory testing by government agencies" or testers they license. Government should be able "to block both commercial model releases and internal frontier training/deployments". Not higher: he does not say every maker must first prove safety.
+- **Dario Amodei** s15 40 → 32 med. Same essay: "stopping or pausing AI development is both infeasible and undesirable". The button removes "infeasible" but not "undesirable". He proposes waits of 60 to 90 days.
+- **Daniel Kokotajlo** p7 88 → 92 high. AI Futures update (10 Nov, source 14): his middle date for AI that beats top experts is Sept 2027 (was late 2028). For a superhuman AI researcher it is May 2027.
+
+**Checked, unchanged**
+- **Dario Amodei**, other items: no risk number in the essay (risk can be made "very small"). It backs talks with China plus export controls, as s4 and s5 already say. X post of 25 Nov: "Turning over governance to AI is a terrible idea" (Newsweek). CNBC interview of 19 Nov: pacing is choosing 90 mph over 200.
+- **Daniel Kokotajlo**, other items: the team posts of 18 Nov, 30 Nov and 1 Dec ask for a pause on AI research and doubt safety cases. Other people wrote them, so s15 and s6 stay. No new risk number.
+- **Demis Hassabis**: Masters of Scale podcast (about 6 Nov, transcript returned 403) says an "oil spill" is coming "on the current trajectory". Same idea as his "warning shots", so d11 stays at 55. The WSJ line "wrong regulation is worse than no regulation" dates from October and its context is unclear, so s6 stays at 65.
+  - UK call for a global agreement (30 Nov): Hassabis reportedly backed Prime Minister Burnham on X: "human oversight and dynamic safety & security standards are critical" (FourWeekMBA search snippet; the page returned 403; Chinese tech press via WorldAttention says the same). We found no treaty limits or inspections in his own words, so s4 stays at 40.
+  - Role: already right. Since 5 Aug 2026 he has been chairman of Google DeepMind and chief scientist of Alphabet; Koray Kavukcuoglu runs it day to day (CNBC, 12 Aug, and Sovereign Magazine, both seen in search results). Nothing changed in this period.
+- **Stuart Russell**: FocusEurope interview (republished 10 Nov): no AI above a certain level "until you prove they are safe". Signed the MisAnthropic Statement. Sky News interview (about 24 Nov): headline only. Fits s6 97 and d14 10.
+- **Emily M. Bender**: no new dated statement found.
+- **Gary Marcus**: 22 Nov post on the Riemann proof: "the results do not mean that AGI has arrived". 24 Nov post: pull agents with internet access, "FDA-like review", models "cannot be controlled". Signed the MisAnthropic Statement. Fits p7 12, s6 92. d14 stays at 45: the remark is about today's models.
+- **Vitalik Buterin**: essay "Contra Scott on SURA" (28 Nov, read in part): "significantly warmer toward the open-weights labs"; sharing access without power is "fundamentally unstable". Fits s11 85 and p4 78. Press says he accepts slowing all AI, open models included, if the danger rises fast (second-hand).
+- **Max Tegmark**: Novara Media interview (22 Nov transcript): "quite hard to see any scenario" where we keep control; self-improving AI is "not inevitable". No number. Fits d14 20 and d20.
+- **Leopold Aschenbrenner**: Q3 letter of 24 Nov, leaked and marked confidential. It expects superintelligence in 2028 "barring a regulatory ban" (Kingy, 28 Nov), in line with p7 92. Its safety pages may bear on s13 and d12, but no public press piece quotes them in full. Left for the owner to decide whether to use a leaked document.
+
+Not verified: Hassabis's post on X, the Masters of Scale wording, the Sky News interview, the Washington Post article on Amodei, and the parts of Buterin's essay that could not be fetched.
+
+> Check (2 Dec 2026): Kokotajlo p7 kept at 92 but lowered to med. The post says all its authors expect a superhuman AI researcher in 2027; his personal date for beating top experts (Sept 2027) was seen only in a summary of a chart caption. Amodei's and OpenAI's quotes of 30 Nov were checked word for word on their pages; in Amodei's proposal it is the government that could block a model.
