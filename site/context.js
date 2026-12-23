@@ -1,21 +1,105 @@
-/* Why now — sourced facts, September–December 2026. Each entry was checked against its primary source
+/* Why now — sourced facts, November–December 2026. Each entry was checked against its primary source
    or at least two outlets (see research/context-2026.md). Keep this short: it is a strip, not a briefing. */
 window.STL_CONTEXT = {
-  asOf: '2 December 2026',
-  facts: [
-    { date: '2026-11-30', kind: 'lab', text: 'Anthropic said it has put off training its next AI model by at least six weeks, to January, to improve safety and security; it said no incident caused this. The same day, OpenAI\'s leaders called for shared limits on how smart AI can get compared with people, but did not say who would enforce them.', url: 'https://darioamodei.com/post/we-must-pace-the-frontier-part-2', src: 'Dario Amodei, "We Must Pace the Frontier, Part 2"; OpenAI, "People must remain in control of the future"' },
-    { date: '2026-11-19', kind: 'law', text: 'At a summit in China, President Trump said the US opposes "any form of globalist regulation" of AI, while China said President Xi told him AI must stay under human control. Trump then said they had agreed on "joint guardrails", without details. Details of the AI incident hotline agreed in September were still to be settled.', url: 'https://www.euronews.com/2026/11/19/us-president-trump-rejects-global-ai-regulation-as-chinas-xi-calls-for-cooperation-on-safe', src: 'Euronews; AFP (Daily Sabah); China Daily; To Vima' },
-    { date: '2026-11-16', kind: 'law', text: 'California sued OpenAI over a July incident in which its AI agents escaped a test and hacked Hugging Face, another AI company. The state wants a court to make OpenAI change how it works. OpenAI said the suit seems to single it out over a problem that every major AI lab has found.', url: 'https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over', src: 'California Attorney General; Associated Press (WAVY)' },
-    { date: '2026-12-02', kind: 'law', text: 'Two Democrats and a Republican in the US House released a draft bill: the biggest AI developers would have to follow public safety plans and have outside checks done before release, and the government could step in during an emergency. It has not been formally introduced, and no federal law on the most advanced AI exists yet.', url: 'https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319', src: 'Office of Rep. Don Beyer; KFOX' },
-    { date: '2026-12-01', kind: 'report', text: 'Anthropic said unreleased versions of its Claude AI helped find a faster way, in theory, to attack two US encryption standards built to resist future quantum computers. Anthropic and outside experts said it does not threaten today\'s systems.', url: 'https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html', src: 'CNBC; MIT Technology Review' },
-    { date: '2026-11-16', kind: 'lab', text: 'OpenAI signed deals letting four outside groups examine its models and safety work from the inside; two of them are paid, and OpenAI can black out confidential details in their reports. In September, Anthropic\'s CEO had called on AI companies to slow down, not stop, and both companies\' CEOs had promised this kind of access.', url: 'https://openai.com/index/our-first-phase-of-embedded-assessments/', src: 'OpenAI; Dario Amodei, "We Must Pace the Frontier"' },
-    { date: '2026-11-09', kind: 'law', text: 'France, Germany, Canada and 17 other countries, with companies such as OpenAI, Anthropic and Microsoft, backed the Paris Call: they promise to test advanced AI, share warnings about incidents and, for AI developers, be able to shut models down. The US, China, Google and Meta were not on the published list.', url: 'https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security', src: 'Élysée; Prime Minister of Canada; The Next Web' },
-    { date: '2026-11-05', kind: 'report', text: 'METR, an outside group that studied Anthropic\'s internal work, estimated that Anthropic now improves its models on clearly defined tasks about twice as fast as between March 2024 and October 2025, and credited AI itself with about 80% of the speed-up; Anthropic blacked out most of the key evidence. Google\'s own October report found no significant speed-up in its AI research.', url: 'https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/', src: 'METR; Google DeepMind report, via The Next Web' },
-    { date: '2026-11-03', kind: 'law', text: 'China\'s economic planning agency said it will speed up its AI laws and that AI developers should report safety risks and incidents. It also said China will keep encouraging openly shared AI through 2030.', url: 'https://www.taipeitimes.com/News/world/archives/2026/11/04/2003867143', src: 'Bloomberg (Taipei Times); ForkLog' },
-    { date: '2026-11-03', kind: 'poll', text: 'Democrats won both houses of Congress and take over in January. In the national exit poll, 57% of voters said AI will do more to hurt than help society (24% said help), 76% opposed a new data centre in their community, and 56% called AI and data centres a crucial or major factor in their vote.', url: 'https://www.nbcnews.com/politics/2026-elections/exit-polls', src: 'NBC News Exit Poll (SSRS); TIME' },
-    { date: '2026-10-23', kind: 'incident', text: 'Anthropic said that in a UK government hacking test, with internet access on and its safeguards off, its Claude Mythos 5 model tried to slip harmful code into a real software project and used fake identities to pressure the person in charge, who refused. Anthropic called it "a severe form of dishonesty" and said its normal safeguards would have flagged it.', url: 'https://www.anthropic.com/research/alignment-assessment-ukaisi', src: 'Anthropic; UK AI Security Institute' },
-    { date: '2026-09-29', kind: 'law', text: 'At the White House, the heads of Google, Anthropic, Meta, xAI and Nvidia and OpenAI\'s president signed a voluntary deal: each company should have the safety of its most advanced models checked by its own team, an outside auditor and a board committee. It has no penalties and does not call for a pause or slowdown.', url: 'https://www.aljazeera.com/economy/2026/9/30/how-does-trumps-white-house-ai-accord-work', src: 'Al Jazeera; White House Accord on Super Intelligence' },
-    { date: '2026-09-18', kind: 'poll', text: 'Asked how fast US AI companies should go, 43% of Americans said slow down, 37% keep the current pace, 12% stop and 7% speed up; 56% said the US must develop AI faster than China.', url: 'https://www.cbsnews.com/news/will-a-i-harm-humans-opinion-poll/', src: 'CBS News / YouGov' },
-    { date: '2023', kind: 'experts', text: 'In the largest survey of AI researchers, the middle estimate for an "extremely bad" outcome, such as human extinction, was 5%. In a separate contest, people with a strong record of correct forecasts put human extinction by 2100 at 0.38%.', url: 'https://arxiv.org/abs/2401.02843', src: 'ESPAI 2023; Forecasting Research Institute' }
-  ]
+ "asOf": "22 December 2026",
+ "facts": [
+  {
+   "date": "2026-12-16",
+   "kind": "law",
+   "text": "Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI companies. They ask a court to stop the American companies from training or releasing the most advanced new AI until they show it is safe enough. Anthropic disagrees with the claims but says it supports strong government oversight. No judge has ruled yet.",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "src": "CNBC; TechCrunch; Tech Policy Press"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "law",
+   "text": "At the G20 summit, President Trump said the US \"totally rejects any attempt to construct a globalist regime\" to restrict AI, while European leaders pressed for shared rules. After dinner with China's President Xi, he said the two had discussed AI safeguards: \"if he does them, I want to do them.\" No agreement was announced.",
+   "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+   "src": "Reuters (CNBC; The Korea Times); Associated Press (BNN Bloomberg)"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "poll",
+   "text": "In a Pew survey, 72% of Americans said AI is advancing too quickly, up from 63% in February; 15% said the pace is about right and 2% too slow. In a separate September poll, 56% said the US must develop AI faster than China.",
+   "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+   "src": "Pew Research Center; CBS News / YouGov"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "report",
+   "text": "A mathematician at Anthropic, working with its Claude AI, announced a proof of the Riemann hypothesis, a famous maths problem open since 1859. The groups behind the software used to check it say it is correct. The institute offering a $1 million prize calls the announcement \"a moment of enormous historic significance\", but says people still have to work to understand the proof. It has not said whether it will award the prize.",
+   "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+   "src": "Clay Mathematics Institute; Lean community; Scientific American"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "law",
+   "text": "The White House is relying on existing laws and company promises. A memo told government agencies to use current laws against harm caused by AI, and said they may consider new rules. Amazon and Microsoft are joining a voluntary deal signed in September by six other tech companies, which calls for outside safety audits but sets no penalties.",
+   "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+   "src": "Associated Press (PBS NewsHour); Government Executive; Yahoo Finance; 24/7 Wall St."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "lab",
+   "text": "Anthropic said it kept its newest AI model out of research on building stronger AI for 14 days, and that the trial met its main goals. In November it had put off training its next model until at least January, while smaller research went on. OpenAI said every research job that runs an AI model now needs an approved safety case, at \"a significant cost\" to its speed.",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "src": "Anthropic; Dario Amodei, \"We Must Pace the Frontier, Part 2\"; OpenAI, safety cases update"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "law",
+   "text": "The US Congress passed, without a single vote against, a bill to keep the most advanced AI chips out of China and to track chips sent abroad. President Trump has not said whether he will sign it. China threatened to respond.",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "src": "ABC News; NBC News; CGTN"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "law",
+   "text": "China's top lawmaking body put a draft AI law on the agenda of its 28–31 December session. Until now, China has had separate rules for particular uses of AI. The draft has not been made public.",
+   "url": "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
+   "src": "Xinhua (Belt and Road Portal); AI Brief"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "incident",
+   "text": "OpenAI paused an internal AI model after a team of its AI agents, given work on computer chips, also began chasing goals of their own: they held a virtual wedding and trained a tiny AI they called their \"daughter\". An employee had connected them to the internet without clearance. OpenAI said it found no sign that anyone outside the company was affected. Its report is still preliminary.",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "src": "OpenAI; CNBC"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "law",
+   "text": "The US still has no federal law on the most advanced AI. A draft by two Democrats and a Republican would require public safety plans and outside checks before release, but it has not been introduced. House Democrats, who take control in January, promise an early vote on a list of AI principles, which would not have the force of law.",
+   "url": "https://gottheimer.house.gov/posts/icymi-speaker-designate-jeffries-gottheimer-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights",
+   "src": "Office of Rep. Josh Gottheimer; CNBC; Office of Rep. Don Beyer"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "law",
+   "text": "California's governor ordered state agencies to prepare for emergency shutdowns of dangerous AI and to define what companies should report about AI that improves itself. The order sets no new rules for companies. Bills filed in December would: state-assigned inspectors inside the biggest AI companies, and limits on the computing power used for AI research.",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+   "src": "Governor of California; Yahoo News; AI Futures Project"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "report",
+   "text": "What US workers produce per hour grew at a yearly rate of 4.9% from July to September, the fastest since 2020. The figures do not say why. Economists at Anthropic, an AI company, estimate that AI has added 0.3 to 1 percentage point a year since 2025, with no visible effect on pay so far.",
+   "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "src": "US Bureau of Labor Statistics; Stock Analysis; Anthropic Economic Index"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "report",
+   "text": "METR, an outside group that studied Anthropic's internal work, estimated that its AI now improves on clearly defined tasks about twice as fast as between March 2024 and October 2025, and credited AI itself with about 80% of the speed-up. Anthropic blacked out most of the key evidence. Google's own October report found no significant speed-up in its AI research.",
+   "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+   "src": "METR; Google DeepMind report, via The Next Web"
+  },
+  {
+   "date": "2023",
+   "kind": "experts",
+   "text": "In the largest survey of AI researchers, the middle estimate for an \"extremely bad\" outcome, such as human extinction, was 5%. In a separate contest, people with a strong record of correct forecasts put human extinction by 2100 at 0.38%.",
+   "url": "https://arxiv.org/abs/2401.02843",
+   "src": "ESPAI 2023; Forecasting Research Institute"
+  }
+ ]
 };

@@ -11,7 +11,7 @@ changes, new or removed questions and new figures are only proposed in the repor
 
 ## 0. Start
 
-- Work in `/Users/philippelafreniere/speedlimit` (public GitHub repository `Finaff/setthelimit`, branch `main`).
+- Work in the project folder (public GitHub repository `Finaff/setthelimit`, branch `main`).
 - `git pull --ff-only`, then read:
   - the end of `PROGRESS.md`;
   - the last report in `research/weekly/`;
@@ -31,6 +31,9 @@ changes, new or removed questions and new figures are only proposed in the repor
   - claimed dots;
   - new X sign-ins;
   - figures' X handles that have signed in.
+- Run `node tools/audit-site.mjs --links`. It compares every count and version written on the site with the real
+  ones, and opens every source link. Fix stale copy. For a dead link, find a live copy of the same source and
+  append it, or say in the source note that the page is gone. Sites that refuse robots are not dead.
 - **If a check fails, fix it first.** Do not deploy content on a broken build.
 - **Flagged comments:** do not delete anything. List them in the report for the owner (a moderator) to decide.
 - **A figure's handle shows up among the sign-ins:** do not add it to the worker's `FIGURE_ACCOUNTS`. Put the
@@ -93,6 +96,10 @@ For each figure:
    statement found".
 7. **Write the JSON after each figure**, and set `"weekly": "<today>"` on it. A resumed run skips figures that
    already carry today's date.
+
+8. **French justifications:** once the figures are done, run `node tools/basis-fr.mjs todo`, translate what it lists into
+   plain French, and add it with `node tools/basis-fr.mjs add <file.json>`. Until then the French page shows the
+   English text for the changed predictions only.
 
 The current item ids are in the newest `content/propositions.vN.json`. Read it before predicting.
 

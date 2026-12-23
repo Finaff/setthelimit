@@ -1,13 +1,13 @@
 /* French role, camp, bio and oneLiner for each figure in site/figures.js, keyed by figure id. */
 window.STL_FIGURES_FR = {
  "yudkowsky": {
-  "role": "Cofondateur du Machine Intelligence Research Institute (MIRI)\u00a0; coauteur de «\u00a0If Anyone Builds It, Everyone Dies\u00a0» (2025) — en date de sept. 2026",
+  "role": "Cofondateur du Machine Intelligence Research Institute (MIRI)\u00a0; coauteur de «\u00a0If Anyone Builds It, Everyone Dies\u00a0» (2025) — en date de déc. 2026",
   "camp": "plaide pour un arrêt mondial",
   "bio": "Eliezer Yudkowsky est un chercheur en IA et auteur américain, cofondateur du Machine Intelligence Research Institute (MIRI), qui soutient depuis le début des années 2000 que l’alignement de l’IA surhumaine est le problème central du siècle. Son livre de 2025 écrit avec Nate Soares, «\u00a0If Anyone Builds It, Everyone Dies\u00a0», réclame un arrêt du développement de la superintelligence, appliqué de façon contraignante à l’échelle internationale.",
   "oneLiner": "Une IA surhumaine construite avec les méthodes actuelles tuerait tout le monde\u00a0; la seule réponse sensée est un arrêt mondial et contraignant."
  },
  "andreessen": {
-  "role": "Cofondateur et associé commandité d’Andreessen Horowitz (a16z) — en date de sept. 2026",
+  "role": "Cofondateur et associé commandité d’Andreessen Horowitz (a16z) — en date de déc. 2026",
   "camp": "techno-optimiste",
   "bio": "Marc Andreessen a cocréé le navigateur Mosaic, cofondé Netscape, puis cofondé en 2009 la société de capital-risque Andreessen Horowitz, un investisseur majeur dans les jeunes pousses de l’IA. Ses essais de 2023, «\u00a0Why AI Will Save the World\u00a0» et «\u00a0The Techno-Optimist Manifesto\u00a0», soutiennent qu’accélérer l’IA est un impératif moral et que le danger, c’est la réglementation dictée par la peur, pas l’IA.",
   "oneLiner": "L’IA, ce sont des mathématiques conçues et exploitées par des gens\u00a0; les vrais risques sont la stagnation, les cartels et une victoire de la Chine, pas des machines qui s’emballent."
@@ -25,28 +25,28 @@ window.STL_FIGURES_FR = {
   "oneLiner": "Les grands modèles de langage sont une impasse, pas une menace\u00a0; le vrai danger, c’est que quelques entreprises possèdent l’IA\u00a0: il faut donc la garder ouverte et construire de meilleurs systèmes."
  },
  "hinton": {
-  "role": "Professeur émérite, Université de Toronto\u00a0; prix Nobel de physique 2024\u00a0; a quitté Google en 2023 pour parler librement des risques de l’IA — en date de sept. 2026",
+  "role": "Professeur émérite, Université de Toronto\u00a0; prix Nobel de physique 2024\u00a0; a quitté Google en 2023 pour parler librement des risques de l’IA — en date de déc. 2026",
   "camp": "pionnier inquiet",
   "bio": "Geoffrey Hinton est un informaticien britanno-canadien dont les travaux sur les réseaux de neurones lui ont valu le prix Turing 2018 et le prix Nobel de physique 2024. Il a quitté Google en 2023 pour parler ouvertement des risques de la technologie qu’il a contribué à créer\u00a0; il soutient aujourd’hui que la superintelligence est probable d’ici dix ans et que les gouvernements réglementent trop lentement.",
   "oneLiner": "La superintelligence arrivera d’ici dix ans et pourrait nous remplacer\u00a0; il ne faut pas cesser de construire, mais ralentir et réglementer dès maintenant."
  },
  "bengio": {
-  "role": "Professeur, Université de Montréal\u00a0; fondateur de Mila\u00a0; président du Rapport international sur la sécurité de l’IA\u00a0; fondateur et président de LawZero — en date de sept. 2026",
+  "role": "Professeur, Université de Montréal\u00a0; fondateur de Mila\u00a0; président du Rapport international sur la sécurité de l’IA\u00a0; fondateur et président de LawZero — en date de déc. 2026",
   "camp": "scientifique qui place la sécurité d’abord",
   "bio": "Yoshua Bengio est un informaticien canadien, lauréat du prix Turing 2018 pour ses travaux sur l’apprentissage profond et fondateur de Mila, l’institut montréalais. Depuis 2023, il préside le Rapport international sur la sécurité de l’IA\u00a0; en 2025, il a lancé l’organisme sans but lucratif LawZero pour construire une «\u00a0IA scientifique\u00a0» (Scientist AI), une solution de rechange non agentique qui, soutient-il, serait sûre par conception.",
   "oneLiner": "Les agents d’IA mentent déjà et cherchent déjà à se préserver\u00a0; il faut construire une «\u00a0IA scientifique\u00a0» non agentique, réglementer comme pour le nucléaire et ne pas miser sur la chance."
  },
  "altman": {
-  "role": "Cofondateur et PDG d’OpenAI — en date de sept. 2026",
+  "role": "Cofondateur et PDG d’OpenAI — en date de déc. 2026",
   "camp": "bâtisseur optimiste, favorable aux garde-fous",
   "bio": "Sam Altman est le cofondateur et PDG d’OpenAI, l’entreprise à l’origine de ChatGPT, et l’ancien président de l’accélérateur de jeunes pousses Y Combinator. Il soutient que la superintelligence pourrait arriver d’ici quelques années et que ses bienfaits seront énormes, et que le développement devrait se poursuivre avec une cadence réglée, des travaux de sécurité et une coordination internationale, plutôt que d’être arrêté.",
   "oneLiner": "La superintelligence est proche et surtout merveilleuse\u00a0; il faut continuer à construire, régler la cadence de l’IA de pointe et se coordonner pour que personne ne perde le contrôle."
  },
  "dario-amodei": {
-  "role": "Cofondateur et PDG d’Anthropic (en date de sept. 2026)",
+  "role": "Cofondateur et PDG d’Anthropic (en date de déc. 2026)",
   "camp": "homme de l’intérieur inquiet, qui réclame désormais un ralentissement coordonné",
   "bio": "Physicien devenu chercheur en IA, il a dirigé les travaux sur GPT-2 et GPT-3 chez OpenAI avant de cofonder Anthropic en 2021. Auteur des essais «\u00a0Machines of Loving Grace\u00a0» (2024), «\u00a0The Adolescence of Technology\u00a0» (2026) et «\u00a0We Must Pace the Frontier\u00a0» (2026).",
-  "oneLiner": "Évalue le risque de catastrophe à environ 25\u00a0%, appuie les contrôles à l’exportation et les tests obligatoires, et demande désormais à l’industrie de régler la cadence de l’IA de pointe."
+  "oneLiner": "Voit un vrai risque de catastrophe. Réclame des tests obligatoires, moins d’exportations de puces et un rythme plus lent, mais pas une pause des États-Unis seuls."
  },
  "demis-hassabis": {
   "role": "Président du conseil de Google DeepMind et scientifique en chef d’Alphabet depuis août 2026 (PDG de DeepMind jusque-là)\u00a0; PDG d’Isomorphic Labs\u00a0; lauréat du prix Nobel de chimie 2024",
@@ -79,7 +79,7 @@ window.STL_FIGURES_FR = {
   "oneLiner": "Accélérer les technologies défensives et décentralisées\u00a0; éviter à la fois une superintelligence hors de contrôle et son contrôle par un acteur unique."
  },
  "max-tegmark": {
-  "role": "Professeur de physique, MIT\u00a0; président et cofondateur du Future of Life Institute",
+  "role": "Professeur de physique, MIT\u00a0; cofondateur et président du conseil du Future of Life Institute (en date de déc. 2026)",
   "camp": "plaide pour une interdiction de la superintelligence",
   "bio": "Physicien et chercheur en apprentissage automatique, auteur de «\u00a0Life 3.0\u00a0» (2017). Par l’entremise du Future of Life Institute, il a organisé la lettre de 2023 réclamant une «\u00a0pause\u00a0» et la déclaration de 2025 sur la superintelligence (Statement on Superintelligence), qui réclame une interdiction tant que la sécurité n’est pas scientifiquement établie.",
   "oneLiner": "La superintelligence est une course au suicide (plus de 90\u00a0% de risque de perte de contrôle)\u00a0; il faut l’interdire tant que sa sécurité n’est pas prouvée et construire plutôt des IA-outils."

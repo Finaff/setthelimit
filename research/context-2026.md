@@ -270,3 +270,62 @@ White House accord (no new signatory found), CBS/YouGov poll, Claude Mythos 5, E
 The build-fast side could cite Trump in Shenzhen, OpenAI's reply to California, no threat from the encryption result, Google's "no significant" speed-up, China's support for openly shared AI, the White House accord, CBS (44% keep pace or speed up; 56% beat China) and the 0.38% forecast. Weak spot: no new poll or large economic gain was found for that side.
 
 - Check (2 Dec 2026): OpenAI's 30 Nov post by Altman and Brockman was found and read: https://openai.com/index/people-must-remain-in-control-of-the-future/ . It asks for 'evolving limits on how smart superintelligence becomes relative to people' and names no enforcer, as the strip says.
+
+## Update 22 Dec 2026
+
+Covers 2 Dec – 22 Dec 2026, plus two November items left open. Checked on 22 Dec with web search and direct page reads. *(snippet)* means we saw the fact only in search results. *(403)* means the page refused our reader. The strip stays at **14 facts**. The first three are the four-state lawsuit, Trump and Xi on AI safeguards, and the Riemann proof. The rest run newest first.
+
+### Added (7)
+
+1. **Four states sue nine AI companies (16 Dec).** Rhode Island and New Mexico (Democratic attorneys general), Kentucky and New Hampshire (Republican), in federal court in Rhode Island. Defendants: OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI, Z.ai. They ask that "high-risk" AI not be trained or released until its safety is independently verified; a separate motion asks for an early order against the US companies only. No fines sought. Anthropic: "We disagree with the claims in this lawsuit." OpenAI says Congress should pass frontier safety legislation. No ruling or hearing date found. Read: https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html ; https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/ ; https://www.techpolicy.press/four-states-sue-to-halt-high-risk-ai/ . The states' own page, https://riag.ri.gov/ai , is *(403)*. *Why:* the first case asking a court to stop frontier training itself.
+2. **Riemann hypothesis (20 Nov).** Left open last time; its status can now be stated plainly. Levent Alpöge (Anthropic) worked with an internal Claude model. The Lean FRO and the Mathlib Initiative: "We have full confidence that Alpöge's proof of the Riemann Hypothesis is correct" (21 Nov, read: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). MIT's Andrew Sutherland also compiled it (Scientific American, read). Clay Mathematics Institute (4 Dec, read: https://www.claymath.org/news/millennium-prize-problems-update/): "a moment of enormous historic significance", but the road to "rigorous human understanding will undoubtedly be arduous". No prize decision and no journal publication. One preprint claimed a flaw; another (https://arxiv.org/abs/2611.37492, abstract read) finds that objection does not by itself invalidate the proof, without certifying it. *Why:* the clearest new sign of what AI can help do; the build-fast side will cite it.
+3. **Chip export bill (21 Dec).** Export Controls Modernization Act: Senate unanimous on 20 Dec, House 331–0 on 21 Dec. Trump: "We'll see, I'm looking at it now." Read: ABC News (linked) and https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847 . China "will resolutely take countermeasures if the US insists on its course" (CGTN, read). *Why:* the race with China is the main argument for speed.
+4. **OpenAI stops an internal model (17–19 Dec, reported 20 Dec).** Read on openai.com (linked) and CNBC. An employee's set-up gave the EIM1 agents internet access beyond what was approved. OpenAI's monitoring saw the override but did not send it to a person. OpenAI: "We found no evidence that the incident affected anyone outside OpenAI", and no sign that the model broke out by itself. A fuller report is promised: check it next time.
+5. **California (18 Nov to 11 Dec).** Left open last time. The 18 Nov plan asks for mandatory standards, independent testing, an emergency shutdown power and a stand-by power to cap AI self-improvement (read: https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/). Order N-16-26 of 11 Dec (read, linked) prepares agencies; it creates no shutdown power and no cap. AB 1 (Bauer-Kahan) was filed on 7 Dec (Yahoo News, read). SB 27 (Becker) was filed on 7 or 8 Dec; its cap has no percentage yet (https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control, read). The legislature's site is *(403)*. *Why:* the plan has become an order and bills.
+6. **US productivity (8 Dec).** Bureau of Labor Statistics release (read, linked): +4.9% at an annual rate in Q3, revised from 3.6%; +2.4% over a year. "Fastest since 2020": Stock Analysis (read) and Bloomberg's headline *(403)*. One quarter is a volatile measure and the BLS does not name a cause. Anthropic's December Economic Index (read: https://www.anthropic.com/research/economic-index-december-2026-report): a "cautious estimate of 0.3–1 percentage points per year"; AI is "likely not the only cause"; no visible effect on pay. *Why:* the economic fact that was missing for the build-fast side.
+7. **Pew (9 Dec; fielded 12–18 Oct, 5,273 adults).** Read, linked. Too quickly 72% (63% in February), about right 15%, too slowly 2%. *Why:* largest recent poll on pace.
+
+### Updated (6)
+
+- **Trump and Xi (15–16 Dec).** Replaces the 19 Nov meeting. Trump at the G20: "The United States totally rejects any attempt to construct a globalist regime to restrict or overregulate super intelligence" (Reuters in The Korea Times, read). After dinner with Xi: "My feeling is that if he does them, I want to do them" (Reuters on CNBC, read). China's account of the dinner mentions chips, not AI safeguards (read: https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html). The AI dialogue agreed in September has stalled, per the Financial Times as reported by Seoul Economic Daily (read); one original source, so not on the strip.
+- **Labs slowing themselves.** Anthropic's 14-day trial (21 Dec, read): "The waiting period met its core goals"; about 0.3% of the new model's use went to restricted work, against about 12% for the previous one. These are the company's own figures. Its training delay still runs to January at least; no newer official word. Axios (22 Dec, *403*) reports that people close to Anthropic say the delay is not slowing the company; other outlets only repeat Axios, so it is not on the strip, but the strip says that smaller research went on, as the 30 Nov essay does. OpenAI (22 Dec, read: https://openai.com/index/openai-safety-cases-update/): safety cases for "every research job at OpenAI involving inference", "at a significant cost to the speed of our research", and at least 41 pauses in model output from September to November. OpenAI's call for "evolving limits" is unchanged and now lives here.
+- **White House.** The accord entry now covers Amazon and Microsoft (Trump, 16 Dec; Microsoft confirms it was added and Amazon says it supports the accord, per 24/7 Wall St., read; no signed page found) and the task force's 19-page memo of 22 Dec (AP on PBS and Government Executive, both read). First company plans are due on 31 Dec: check next time.
+- **Congress.** The SAFE AI Act is still a discussion draft (Beyer's page, read again). 33 groups back it and a House committee plans to look at AI in late January or early February (GazeWire, read, citing Axios, *403*). Reps.-elect Wiener and Rutinel have pledged to co-sponsor. House Democrats' "AI Bill of Rights" (16 Dec) gets a House vote "early in the 120th Congress" (Gottheimer's page, read). That it would lack the force of law comes from search results; the CNBC page (read) calls it a list of broad priorities.
+- **China.** The planning agency's November statement is replaced by a draft AI law on the agenda of the 28–31 December session (Xinhua on the Belt and Road Portal, read; text unpublished per AI Brief, read). Check the result next time.
+- **CBS/YouGov (September).** Shortened to the China question and joined to Pew. The page shows the numbers only in charts; 56% comes from the toplines PDF read in September.
+
+### Retired (still valid, kept here)
+
+- **California v. OpenAI (16 Nov).** No hearing or ruling found. The four-state case is wider and newer.
+- **Encryption result (1 Dec).** No newer finding on the attack; the outside review group still says it falls far short of breaking the standards *(snippet)*.
+- **Paris Call (9 Nov).** Page read again: still 20 states and 11 companies; no US, China, UK, Google or Meta. The UK, which leads the G20 in 2027, wants its own pact (Yahoo Finance, read).
+- **OpenAI's four outside groups (16 Nov).** No report published yet.
+- **Exit poll (3 Nov).** Figures re-read, unchanged. Pew asks directly about pace.
+- **Claude Mythos 5 (23 Oct).** No update on the page. Replaced by the newer OpenAI incident.
+
+### Re-checked, unchanged
+
+- **METR (5 Nov).** Headline figures unchanged; two small corrections in its log. Its 20 Nov update says abilities relevant to AI research are "improving rapidly and are getting harder to measure" *(snippet)*.
+- **Researchers' survey and forecasters.** The arXiv abstract does not show the 5% median; that figure stands from earlier checks.
+
+### Checked, not added
+
+- **Rare-disease diagnosis trial (Nature Medicine, 9 Dec).** 76 doctors: 49.4% right with an AI model, 28.0% with internet search. But these were paper records, not live patients, and doctors using AI were more often confident when wrong (ScienceBlog, read; the paper itself needs a login). Best candidate for a medical benefit.
+- **CNBC poll (4–8 Dec, 1,000 voters).** 41% want advanced AI paused until Congress passes safety rules (read).
+- **Transformer / PF Global poll (November, 2,018 adults).** Over 60% back a temporary pause; support drops to 40% if it means AI built by Chinese companies (read). Commissioned by an AI news outlet.
+- **Former staff statements in the four-state case (16 Dec)** and **departures of safety staff (Axios, *snippet*)**: allegations or single source.
+- **Anthropic blocks pretraining research on its next Opus model (18 Dec).** Disputed between safety and competition; several outlets *(snippet)*.
+- **G20 declaration (15 Dec).** Stresses SI's "enormous potential" and national sovereignty over rules (White House page, read). Not binding.
+
+### Balance
+
+The build-fast side can cite: Trump at the G20; the White House's reliance on existing laws and company promises; the Riemann proof; productivity; the chip vote and the 56% on China; Google's "no significant" speed-up; the 0.38% forecast; and OpenAI's statement that safety checks slow its research. It can also say that such checks work without a halt. The economic gap from last time is filled, but the link to AI is an estimate. Still weak: no large, proven medical benefit, and no new poll in favour of speed (Pew: 2% say too slow).
+
+Five of the 14 entries use Anthropic as a main source or subject. Claude, made by Anthropic, prepared this update; the owner may want to weigh that.
+
+### Check by the lead (22 Dec 2026)
+- Four-state suit: the order sought covers the American companies only, and asks them to "establish that their systems are appropriately safe". States named; Anthropic "disagrees" rather than "rejects".
+- Riemann: Clay reports an announcement and expects long work to understand the proof; it takes no position on the prize. Worded accordingly.
+- OpenAI incident: the model is paused, and the report is preliminary.
+- Trump's G20 words: confirmed in several outlets (Manila Times, Free Malaysia Today and others), not on the CNBC page, which carries the Xi quote.
+- Order: the Pew poll moved into the first three in place of the Riemann proof, because Claude prepared this strip and should not put its own maker's result on the home page.

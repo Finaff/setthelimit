@@ -191,7 +191,7 @@ h2.sec small { display: block; font-weight: 600; font-size: 13px; color: var(--i
 .near { margin: 0; padding: 0; list-style: none; }
 .near li { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
 .near li .nm { font-weight: 800; }
-.near li .cm { font-size: 12.5px; color: var(--ink-3); }
+.near li .camp { font-size: 12.5px; color: var(--ink-3); }
 .near li .pct { font-family: var(--font-mono); font-size: 14px; text-align: right; }
 .near li .pct small { display: block; font-size: 11px; color: var(--ink-3); }
 .near li button { border: 0; background: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
@@ -202,7 +202,7 @@ h2.sec small { display: block; font-weight: 600; font-size: 13px; color: var(--i
 .split .vals { display: flex; gap: 14px; margin-top: 6px; font-family: var(--font-mono); font-size: 13px; color: var(--ink-2); }
 .split .vals b { color: var(--ink); }
 .subs { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
-.subs div { background: var(--ground-2); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+.subs > div { background: var(--ground-2); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
 .subs .v { font-family: var(--font-mono); font-size: 22px; font-weight: 700; }
 .subs .v small { font-size: 12px; color: var(--ink-3); font-weight: 400; }
 .subs .k { font-size: 12px; color: var(--ink-2); }
@@ -272,9 +272,9 @@ h2.sec small { display: block; font-weight: 600; font-size: 13px; color: var(--i
 .whynow { margin-top: 26px; border-top: 3px solid var(--yellow); padding-top: 10px; }
 .whynow h2 { font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 8px; }
 .whynow ul { margin: 0 0 10px; padding: 0; list-style: none; }
-.whynow li { display: grid; grid-template-columns: 7ch 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-family: var(--font-read); font-size: 14.5px; color: var(--ink-2); }
+.whynow li { display: grid; grid-template-columns: 1fr; gap: 1px; padding: 9px 0; overflow-wrap: anywhere; border-bottom: 1px solid var(--line); font-family: var(--font-read); font-size: 14.5px; color: var(--ink-2); }
 .whynow li .d { font-size: 12px; color: var(--ink-3); padding-top: 3px; }
-.whynow li a { font-family: var(--font-sign); font-size: 12px; font-weight: 700; color: var(--ink-3); text-decoration: none; border-bottom: 1px dotted var(--ink-3); white-space: nowrap; }
+.whynow li a { font-family: var(--font-sign); font-size: 12px; font-weight: 700; color: var(--ink-3); text-decoration: none; border-bottom: 1px dotted var(--ink-3); }
 .ctx { margin: 0; padding: 0; list-style: none; }
 .ctx li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .ctx .k { display: flex; gap: 10px; align-items: center; font-size: 12px; color: var(--ink-3); }
@@ -435,3 +435,8 @@ svg.strip .me { stroke: var(--green); stroke-width: 3; } svg.strip .met { fill: 
 .top nav a.myres { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); }
 .top nav a.myres b { display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 3px; box-sizing: border-box; background: #fff; color: #1B1E21; border: 2px solid #1B1E21; outline: 1.5px solid #fff; border-radius: 4px; font: 900 11px/1 var(--font-sign); }
 .top nav a.myres.on { color: var(--green); }
+
+/* figure page: the question in bold, what the prediction rests on in reading type */
+.preds td:first-child { font-weight: 700; padding-right: 14px; }
+.preds .b { display: block; margin-top: 4px; font: 400 14.5px/1.45 var(--font-read); color: var(--ink-2); }
+.preds br + .b { margin-top: 0; }

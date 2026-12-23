@@ -478,8 +478,38 @@ Period searched: 7 Nov → 2 Dec 2026. Source numbers point into each figure's l
 - **Gary Marcus**: 22 Nov post on the Riemann proof: "the results do not mean that AGI has arrived". 24 Nov post: pull agents with internet access, "FDA-like review", models "cannot be controlled". Signed the MisAnthropic Statement. Fits p7 12, s6 92. d14 stays at 45: the remark is about today's models.
 - **Vitalik Buterin**: essay "Contra Scott on SURA" (28 Nov, read in part): "significantly warmer toward the open-weights labs"; sharing access without power is "fundamentally unstable". Fits s11 85 and p4 78. Press says he accepts slowing all AI, open models included, if the danger rises fast (second-hand).
 - **Max Tegmark**: Novara Media interview (22 Nov transcript): "quite hard to see any scenario" where we keep control; self-improving AI is "not inevitable". No number. Fits d14 20 and d20.
-- **Leopold Aschenbrenner**: Q3 letter of 24 Nov, leaked and marked confidential. It expects superintelligence in 2028 "barring a regulatory ban" (Kingy, 28 Nov), in line with p7 92. Its safety pages may bear on s13 and d12, but no public press piece quotes them in full. Left for the owner to decide whether to use a leaked document.
+- **Leopold Aschenbrenner**: Q3 letter of 24 Nov, leaked and marked confidential. Not used, linked or quoted.
 
 Not verified: Hassabis's post on X, the Masters of Scale wording, the Sky News interview, the Washington Post article on Amodei, and the parts of Buterin's essay that could not be fetched.
 
 > Check (2 Dec 2026): Kokotajlo p7 kept at 92 but lowered to med. The post says all its authors expect a superhuman AI researcher in 2027; his personal date for beating top experts (Sept 2027) was seen only in a summary of a chart caption. Amodei's and OpenAI's quotes of 30 Nov were checked word for word on their pages; in Amodei's proposal it is the government that could block a model.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026. Source numbers point into each figure's list. X blocks our reader.
+
+**Changed**
+- **Dario Amodei** s15 32 → 55 med. X post of 6–7 Dec, read in IBTimes (source 14), same words in France 24 and Fox Business: "if there was a truly global, verifiable pause that included China, then yes, we should do it". That is close to the button. Not higher: he gives no length, and on 30 Nov he still called pausing "undesirable". Earlier value: 40, until 2 Dec 2026.
+- **Dario Amodei** p8 35 → 25 med. Same post: the chances are "very low, particularly the chances of keeping it in place for an extended period of time, but we should try".
+- **Dario Amodei** d20 25 % → 15 % (64 → 56) med. 60 Minutes, 13 Dec (transcript, source 15). Asked about a colleague's estimate of more than 10 % that AI kills all humans within a decade: "my view is the chance is much lower than that". Our number is inferred and stays above 10 %: the question covers 20 years, no limits at all, and a lasting loss of control as well as extinction. d21 stays at 35 %, because he was not asked about misuse or about millions of deaths.
+- **Stuart Russell** p7 40 → 58 med. Novara Live, 9 Dec (clip transcript, source 11): AI systems "will soon get better than the best human engineers at figuring out how to improve the capabilities of AI systems. So if that happens, I think it could well be 2027 when we have systems that really do threaten human control". Conditional, and read only in a third-party transcript.
+- **Gary Marcus** s8 75 → 82 med. His post of 22 Dec (source 17): "Proceeding further into this chaos without fundamentally better ideas is insane".
+
+**Role lines**
+- **Max Tegmark**: "president and co-founder" → "co-founder and chair" of the Future of Life Institute. Its people page lists him as "Founder and Chair" and Anthony Aguirre as "President and CEO".
+- **Dario Amodei**: "as of Dec 2026" (CBS, 13 Dec; UK government page, 30 Nov).
+- Still right: Hassabis (UK government page: "Chair of Google DeepMind"; Isomorphic Labs page: "Founder and CEO"; Alphabet title from the August announcement), Bender (her university page), Kokotajlo (AI Futures page).
+- **Stuart Russell**: sources disagree. Berkeley's department page says "Professor Emeritus, Professor in the Graduate School"; his own page still says "Distinguished Professor". Left alone for the owner. Director of CHAI is confirmed by the department page.
+- Marcus, Buterin and Aschenbrenner: no primary page checked today gives their titles in full. No sign of a change.
+
+**Checked, unchanged**
+- **Dario Amodei**, other items: on 60 Minutes, "we don't need to stop the car", but "We need a speed limit on it"; "I absolutely believe that we have to stay ahead of China". Fits s13 6 and s5 70.
+- **Demis Hassabis**: at the launch of the King's AI principles (4 Dec). Reported as saying humans should always be in control and AI should be built "as the ultimate tool for science and human progress" (search result only). A wish, not a forecast: d19 stays at 35.
+- **Emily M. Bender**: no new statement on these questions found.
+- **Gary Marcus**, other items: post of 22 Dec: cyberattacks "could be associated with hundreds, thousands, maybe even hundreds of thousands deaths", and war could bring "far more casualties". These are about 2027 and give no odds, so d21 stays at 25 %.
+- **Vitalik Buterin**: post of 7 Dec is about AI and mathematics. On 16 Dec (Phemex, second-hand) he said offensive technologies "can be deployed at will" while defences "only work when widely adopted". Dr. Web says his 28 Nov essay accepts slowing open models too if AI turns dangerous very fast. We could not find that passage in the essay, so s11 stays at 85.
+- **Max Tegmark**: no new dated statement found.
+- **Daniel Kokotajlo**: Lex Fridman podcast 506 (1 Dec). AI takeover is "higher than seventy percent on our current trajectory", about ten percent under his Plan A. Fits d20 80 % and p9 90. He also gives "fifty percent chance by end of twenty twenty-eight" for full automation of AI research, later than the November post he co-signed (2027). p7 stays at 92: both dates are well before 2035.
+- **Leopold Aschenbrenner**: no new public statement found. The leaked letter was not used.
+
+Not verified: the Novara video itself; Amodei's post on X itself; Hassabis's exact words on 4 Dec; Buterin's December post; Marcus's nine predictions for 2027 (paywalled).

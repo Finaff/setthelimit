@@ -8,7 +8,7 @@
     {
       "id": "dario-amodei",
       "name": "Dario Amodei",
-      "role": "Co-founder and CEO of Anthropic (as of Sept 2026)",
+      "role": "Co-founder and CEO of Anthropic (as of Dec 2026)",
       "camp": "worried insider, now urging a coordinated slowdown",
       "bio": "Physicist-turned-AI researcher who led GPT-2/GPT-3 work at OpenAI before co-founding Anthropic in 2021. Author of the essays 'Machines of Loving Grace' (2024), 'The Adolescence of Technology' (2026) and 'We Must Pace the Frontier' (2026).",
       "sources": [
@@ -96,6 +96,18 @@
           "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "date": "2026-11-30",
           "note": "Five ideas for a law. Quotes: 'rigorous, mandatory testing by government agencies' or testers they license; 'The government should have the ability to block both commercial model releases and internal frontier training/deployments'; 'stopping or pausing AI development is both infeasible and undesirable'. Wait of 60 to 90 days before a new model helps build the next. Next model delayed at least six weeks."
+        },
+        {
+          "title": "Amodei's X post on a global pause (quoted in International Business Times)",
+          "url": "https://www.ibtimes.com/anthropic-ceo-global-ai-pause-china-3810582",
+          "date": "2026-12-07",
+          "note": "X blocks our fetcher; same wording in IBTimes, France 24/AFP and Fox Business. Quotes: 'if there was a truly global, verifiable pause that included China, then yes, we should do it'; 'I think the chances of that happening are very low, particularly the chances of keeping it in place for an extended period of time, but we should try'. Rejects a pause by Anthropic or the US alone. Gives no length."
+        },
+        {
+          "title": "Transcript: Dario Amodei interview with Ross Douthat on 60 Minutes (Singju Post)",
+          "url": "https://singjupost.com/transcript-dario-amodei-interview-with-ross-douthat-on-60-minutes/",
+          "date": "2026-12-13",
+          "note": "Third-party transcript; same quote in Forbes and LessWrong. Asked about a colleague's 'more than 10% chance within the next decade' that AI kills all humans: 'the chance is much lower than that'. Also: 'I don't think probabilities are the right way to think about this'; 'we don't need to stop the car', but 'We need a speed limit on it'. CBS summary: https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview"
         }
       ],
       "predictions": {
@@ -412,19 +424,19 @@
           ]
         },
         "s15": {
-          "value": 32,
+          "value": 55,
           "conf": "med",
-          "basis": "Nov 2026: 'stopping or pausing AI development is both infeasible and undesirable'. The button fixes the first part only. He wants waits of 60 to 90 days, not ten years.",
+          "basis": "Dec 2026: 'if there was a truly global, verifiable pause that included China, then yes, we should do it.' He gives no length, and in Nov called pausing 'undesirable'. Ten years is long for him.",
           "src": [
+            14,
             13,
-            11,
-            0,
-            3
+            15,
+            0
           ],
           "update": {
-            "from": 40,
-            "date": "2026-12-02",
-            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            "from": 32,
+            "date": "2026-12-22",
+            "url": "https://www.ibtimes.com/anthropic-ceo-global-ai-pause-china-3810582"
           }
         },
         "d18": {
@@ -484,14 +496,20 @@
           ]
         },
         "p8": {
-          "value": 35,
+          "value": 25,
           "conf": "med",
-          "basis": "Sept 2026: a deal with China needs ironclad verification or limits narrow enough that cheating is not decisive; secret models and defection are the hard part. At Davos he called an enforceable mutual slowdown very hard.",
+          "basis": "Dec 2026, on a verifiable global pause: chances are 'very low, particularly the chances of keeping it in place for an extended period of time'. In Sept, secret models and defection were the hard part.",
           "src": [
+            14,
             0,
             11,
             4
-          ]
+          ],
+          "update": {
+            "from": 35,
+            "date": "2026-12-22",
+            "url": "https://www.ibtimes.com/anthropic-ceo-global-ai-pause-china-3810582"
+          }
         },
         "p9": {
           "value": 82,
@@ -515,23 +533,29 @@
           ]
         },
         "d20": {
-          "value": 64,
-          "pct": 25,
+          "value": 56,
+          "pct": 15,
           "conf": "med",
-          "basis": "≈ 25 %: 25 % that things go really, really badly (Sept 2025; earlier 10–25 %), and he argues unpaced progress could outrun control. Not all of 'really badly' is irreversible; no pacing adds it back.",
+          "basis": "≈ 15 %: Dec 2026, on a 10 % chance that AI kills all humans within a decade: 'the chance is much lower than that'. Higher here: 20 years, no pacing, and lasting loss of control counts too.",
           "src": [
+            15,
             6,
             0,
             10
-          ]
+          ],
+          "update": {
+            "from": 64,
+            "date": "2026-12-22",
+            "url": "https://singjupost.com/transcript-dario-amodei-interview-with-ross-douthat-on-60-minutes/"
+          }
         }
       },
-      "oneLiner": "Sees ~25% catastrophe risk, backs export controls and mandatory testing, and now asks the industry to pace the frontier.",
+      "oneLiner": "Sees a real risk of catastrophe. Wants mandatory testing, tighter chip exports and a slower pace, but no pause by the US alone.",
       "v5": "2026-09-24",
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "demis-hassabis",
@@ -1077,7 +1101,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "stuart-russell",
@@ -1151,6 +1175,12 @@
           "url": "https://ai-security-letter.org/",
           "date": "2026-10-13",
           "note": "Co-signed (with ~490 scientists by 16 Oct, incl. Hinton, Bengio, Russell): labs 'should immediately adopt high-assurance containment systems' for cyber-capable AI; an international body to set alignment and containment standards; containment failures reported to it. No pause, no inspections."
+        },
+        {
+          "title": "Stuart Russell on Novara Live, clip transcript (SafeSmart)",
+          "url": "https://safesmart.ai/assets/stories/stuart-russell-2027-human-control",
+          "date": "2026-12-09",
+          "note": "Third-party transcript of a clip; the video itself (youtube.com/watch?v=Ml923aDSTBU) could not be read. Quotes: 'we would expect that they will soon get better than the best human engineers at figuring out how to improve the capabilities of AI systems. So if that happens, I think it could well be 2027 when we have systems that really do threaten human control.' Second sentence also quoted by Robert Reich (12 Dec 2026)."
         }
       ],
       "predictions": {
@@ -1509,13 +1539,19 @@
           ]
         },
         "p7": {
-          "value": 40,
+          "value": 58,
           "conf": "med",
-          "basis": "Dec 2025: AGI is virtually certain unless something intervenes, but he expects it to take longer than the CEOs' 2030 forecasts, since we do not yet understand how to build it. No year given. Converted.",
+          "basis": "Dec 2026: expects AI to beat the best engineers at improving AI soon; if so, 'it could well be 2027 when we have systems that really do threaten human control'. In 2025 he expected AGI later than 2030.",
           "src": [
+            11,
             1,
             5
-          ]
+          ],
+          "update": {
+            "from": 40,
+            "date": "2026-12-22",
+            "url": "https://safesmart.ai/assets/stories/stuart-russell-2027-human-control"
+          }
         },
         "p8": {
           "value": 62,
@@ -1565,7 +1601,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "emily-bender",
@@ -2056,7 +2092,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "gary-marcus",
@@ -2166,6 +2202,12 @@
           "url": "https://garymarcus.substack.com/p/we-must-recall-open-ended-ai-agents",
           "date": "2026-10-10",
           "note": "'Until they can be fixed, they should be removed from the market, just like a car with defective brakes.' Calls for a temporary recall of agents; says they 'simply cannot be trusted'."
+        },
+        {
+          "title": "Anthropic's efforts at AI safety have been a failure, and a charade (Marcus on AI)",
+          "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+          "date": "2026-12-22",
+          "note": "His own post. Quotes: 'I honestly see no evidence that LLM-centered AI systems can ever be made safe'; 'Proceeding further into this chaos without fundamentally better ideas is insane.'"
         }
       ],
       "predictions": {
@@ -2319,13 +2361,19 @@
           ]
         },
         "s8": {
-          "value": 75,
+          "value": 82,
           "conf": "med",
-          "basis": "Signed the 2023 pause letter; 'we have let too much slide, and done too little to face the risks'.",
+          "basis": "Dec 2026, on today's AI: 'Proceeding further into this chaos without fundamentally better ideas is insane.' He signed the 2023 pause letter. He names no length of delay.",
           "src": [
+            17,
             5,
             6
-          ]
+          ],
+          "update": {
+            "from": 75,
+            "date": "2026-12-22",
+            "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have"
+          }
         },
         "s9": {
           "value": 85,
@@ -2588,7 +2636,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "vitalik-buterin",
@@ -3066,12 +3114,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "max-tegmark",
       "name": "Max Tegmark",
-      "role": "Professor of Physics, MIT; president and co-founder of the Future of Life Institute",
+      "role": "Professor of Physics, MIT; co-founder and chair of the Future of Life Institute (as of Dec 2026)",
       "camp": "argues for a prohibition on superintelligence",
       "bio": "Physicist and machine-learning researcher, author of 'Life 3.0' (2017). Through the Future of Life Institute he organised the 2023 'pause' letter and the 2025 Statement on Superintelligence calling for a prohibition until safety is scientifically established.",
       "sources": [
@@ -3577,7 +3625,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "daniel-kokotajlo",
@@ -4144,7 +4192,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "leopold-aschenbrenner",
@@ -4620,7 +4668,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }

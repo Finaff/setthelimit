@@ -440,3 +440,26 @@ Period searched: 7 Nov → 2 Dec 2026. Source numbers point into each figure's l
 - **Yoshua Bengio**: at the Barbados AI safety summit (23 Nov). Post of 24 Nov, via Digg: "International governance and open global dialogue are essential". Fits s4 85.
 
 Not verified: Bengio's post, Yudkowsky's remark and LeCun's post were read second-hand. No value rests on them.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026. Source numbers point into each figure's list. X blocks our reader.
+
+**Changed**
+- **Yoshua Bengio** d11 40 → 28 med. His post of 9 Dec (source 17), on humans losing control: "We could even cross that point without most people ever being aware of it". Also: "AIs have an incentive to fake good behaviour in testing situations but misbehave when they believe they won't be caught". Not lower: he treats the 2026 escapes as warnings that can be seen now.
+
+**Role lines**
+- "As of Dec 2026" after a check: Yudkowsky (MIRI team page), Andreessen (a16z page), Hinton (his University of Toronto page), Bengio (LawZero team page and his own site), Altman (a16z podcast page, 6 Dec, and press).
+- **Bengio**: wording kept. LawZero's team page and his own site now list him as "President & Scientific Director". Sam Ramadori, co-president in the 2025 announcement, is no longer on the team page. "Founder and president" is right; "co-president" would be out of date.
+- **Verdon** and **LeCun** keep "as of Sept 2026". Extropic last calls Verdon founder and CEO on 29 July 2026. The AMI Labs page lists LeCun as a founder and gives no title. No sign of a change for either.
+
+**Checked, unchanged**
+- **Sam Altman**: a16z podcast, 6 Dec (transcript on Singju Post): "my confidence interval on we push the button on full RSI and nothing goes wrong for people is not super high"; "we are going to need common limits about how fast and how far that is allowed to go". Fits s13 10 and s8 70. "Nothing goes wrong" is much broader than a catastrophe humanity never recovers from, so d20 stays at 48. The limits are to be agreed between labs, not by treaty, so s4 stays at 55. His line that government gets "to make" the decision is about encryption work, not model releases, so s6 stays at 50.
+- **Yoshua Bengio**, other items: posts of 8 and 9 Dec. Loss of control "would potentially be irreversible"; detection is a game "humans will probably lose". Fits d12 75 and d14 25. No probability, date, pause or treaty named.
+- **Eliezer Yudkowsky**: no new dated statement found.
+- **Marc Andreessen**: no new statement of his own found. Press reports on the super PAC he funds (12 Dec) fit s6 5.
+- **Guillaume Verdon**: no new dated statement found.
+- **Yann LeCun**: nothing new after his X post of 22 Nov.
+- **Geoffrey Hinton**: no new dated statement found. AIbase (14 Dec) says he repeated his 10 % extinction figure in late November. Fits d20 30 %.
+
+Not verified: Hinton's late November remark (one aggregator); Altman's remarks at AWS re:Invent on 1 Dec (press page returned 403).

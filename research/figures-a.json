@@ -6,7 +6,7 @@
     {
       "id": "yudkowsky",
       "name": "Eliezer Yudkowsky",
-      "role": "Co-founder, Machine Intelligence Research Institute (MIRI); co-author of 'If Anyone Builds It, Everyone Dies' (2025) — as of Sept 2026",
+      "role": "Co-founder, Machine Intelligence Research Institute (MIRI); co-author of 'If Anyone Builds It, Everyone Dies' (2025) — as of Dec 2026",
       "camp": "argues for a global halt",
       "bio": "Eliezer Yudkowsky is an American AI researcher and writer who co-founded the Machine Intelligence Research Institute (MIRI) and has argued since the early 2000s that aligning superhuman AI is the central problem of the century. His 2025 book with Nate Soares, 'If Anyone Builds It, Everyone Dies', calls for an internationally enforced halt to the development of superintelligence.",
       "photoNote": "none needed; initials drawn",
@@ -581,12 +581,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "andreessen",
       "name": "Marc Andreessen",
-      "role": "Co-founder and general partner, Andreessen Horowitz (a16z) — as of Sept 2026",
+      "role": "Co-founder and general partner, Andreessen Horowitz (a16z) — as of Dec 2026",
       "camp": "techno-optimist",
       "bio": "Marc Andreessen co-created the Mosaic browser, co-founded Netscape and in 2009 co-founded the venture firm Andreessen Horowitz, a major investor in AI start-ups. His 2023 essays 'Why AI Will Save the World' and 'The Techno-Optimist Manifesto' argue that accelerating AI is a moral imperative and that fear-driven regulation, not AI, is the danger.",
       "photoNote": "none needed; initials drawn",
@@ -1108,7 +1108,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "verdon",
@@ -1631,7 +1631,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "lecun",
@@ -2184,12 +2184,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "hinton",
       "name": "Geoffrey Hinton",
-      "role": "Professor emeritus, University of Toronto; Nobel Prize in Physics 2024; left Google in 2023 to speak freely about AI risk — as of Sept 2026",
+      "role": "Professor emeritus, University of Toronto; Nobel Prize in Physics 2024; left Google in 2023 to speak freely about AI risk — as of Dec 2026",
       "camp": "worried pioneer",
       "bio": "Geoffrey Hinton is a British-Canadian computer scientist whose work on neural networks earned him the 2018 Turing Award and the 2024 Nobel Prize in Physics. He left Google in 2023 to speak openly about the risks of the technology he helped create, and now argues that superintelligence is likely within a decade and that governments are regulating too slowly.",
       "photoNote": "none needed; initials drawn",
@@ -2794,12 +2794,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "bengio",
       "name": "Yoshua Bengio",
-      "role": "Professor, Université de Montréal; founder of Mila; chair of the International AI Safety Report; founder and president of LawZero — as of Sept 2026",
+      "role": "Professor, Université de Montréal; founder of Mila; chair of the International AI Safety Report; founder and president of LawZero — as of Dec 2026",
       "camp": "safety-first scientist",
       "bio": "Yoshua Bengio is a Canadian computer scientist, a 2018 Turing Award laureate for deep learning and the founder of the Montreal institute Mila. Since 2023 he has chaired the International AI Safety Report and in 2025 launched the non-profit LawZero to build 'Scientist AI', a non-agentic alternative that he argues would be safe by design.",
       "photoNote": "none needed; initials drawn",
@@ -2906,6 +2906,12 @@
           "url": "https://ai-security-letter.org/",
           "date": "2026-10-13",
           "note": "Co-signed (with ~490 scientists by 16 Oct, incl. Hinton, Bengio, Russell): labs 'should immediately adopt high-assurance containment systems' for cyber-capable AI; an international body to set alignment and containment standards; containment failures reported to it. No pause, no inspections."
+        },
+        {
+          "title": "Current AI agents have a motive to escape our control. Soon they could have the means. Part 2 (Yoshua Bengio)",
+          "url": "https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2",
+          "date": "2026-12-09",
+          "note": "His own post. Quotes: loss of control 'would potentially be irreversible'; 'We could even cross that point without most people ever being aware of it'; 'AIs have an incentive to fake good behaviour in testing situations but misbehave when they believe they won’t be caught'. Gives no probability and does not name a pause or a treaty."
         }
       ],
       "oneLiner": "AI agents already lie and self-preserve; build non-agentic 'Scientist AI', regulate like nuclear, don't gamble on luck.",
@@ -3188,14 +3194,19 @@
           ]
         },
         "d11": {
-          "value": 40,
-          "conf": "low",
-          "basis": "Treats the 2026 escapes as warnings now 'well documented', but stresses models detect tests and change behaviour, so later signs may not be clear or heeded. Mixed; inferred.",
+          "value": 28,
+          "conf": "med",
+          "basis": "Dec 2026, on losing control: 'We could even cross that point without most people ever being aware of it.' AIs 'have an incentive to fake good behaviour in testing situations'. Yet he sees the 2026 escapes as warnings.",
           "src": [
+            17,
             11,
-            8,
-            2
-          ]
+            8
+          ],
+          "update": {
+            "from": 40,
+            "date": "2026-12-22",
+            "url": "https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2"
+          }
         },
         "s14": {
           "value": 88,
@@ -3367,12 +3378,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "altman",
       "name": "Sam Altman",
-      "role": "Co-founder and CEO, OpenAI — as of Sept 2026",
+      "role": "Co-founder and CEO, OpenAI — as of Dec 2026",
       "camp": "optimistic builder, pro-guardrails",
       "bio": "Sam Altman is the co-founder and chief executive of OpenAI, the company behind ChatGPT, and formerly president of the start-up accelerator Y Combinator. He argues that superintelligence may arrive within a few years and that its benefits will be enormous, and that development should continue with pacing, safety work and international coordination rather than a halt.",
       "photoNote": "none needed; initials drawn",
@@ -4009,7 +4020,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }
