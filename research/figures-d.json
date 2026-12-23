@@ -8,7 +8,7 @@
     {
       "id": "scott-alexander",
       "name": "Scott Alexander",
-      "role": "Psychiatrist and writer of the blog Astral Codex Ten (formerly Slate Star Codex); co-author of the 'AI 2027' scenario (as of Sept 2026)",
+      "role": "Psychiatrist and writer of the blog Astral Codex Ten (formerly Slate Star Codex); co-author of the 'AI 2027' scenario (as of Dec 2026)",
       "camp": "worried forecaster, 'not as much of a doomer'",
       "bio": "Psychiatrist who writes Astral Codex Ten. Co-wrote the 'AI 2027' scenario (April 2025) with Daniel Kokotajlo's AI Futures Project and helped with its July 2026 sequel, 'Plan A'. His June 2026 'My AI Opinions' gives a 20% chance AI wipes out humanity (33% in 2023), a 50% chance of AGI by 2034, and says he is 'nervously but committedly' backing pause activism. He favours a US-China deal with data-centre monitoring over a unilateral halt, and is neutral on open weights. Not on the 2023 CAIS or 2025 superintelligence lists.",
       "oneLiner": "Puts doom at 20%: likelier we survive, but far too high. Wants a verified US-China slowdown, not a race and not a permanent stop.",
@@ -102,6 +102,12 @@
           "url": "https://www.astralcodexten.com/p/every-debate-on-pausing-ai",
           "date": "2026-03-25",
           "note": "Satirical dialogue between a pause Supporter and an Opponent; lines are not labelled as his own. The Supporter says a deal must be transparent and mutually enforceable and that on monitoring 'the math mostly works out', less intrusive than nuclear monitoring; secret Chinese defection is named as the real worry."
+        },
+        {
+          "title": "Astral Codex Ten: How Could AI Kill All Humans?",
+          "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+          "date": "2026-12-05",
+          "note": "Read in full. 'Your control scheme has to win every time; the AI only has to win once'; the safe way is an AI that does not want to kill you, and the way to get it 'is to pause AI until we know what we're doing'."
         }
       ],
       "predictions": {
@@ -297,13 +303,19 @@
           ]
         },
         "d14": {
-          "value": 45,
+          "value": 35,
           "conf": "med",
-          "basis": "Control is possible only before a 'point of no return', after which humans could not stop a hostile AI; he gives a good US-China pause 40%. A dangerous AI is contained only if caught in time.",
+          "basis": "Dec 2026: 'Your control scheme has to win every time; the AI only has to win once.' Not lower: he still gives a good US-China pause 40%, so a danger caught in time can be contained.",
           "src": [
+            15,
             0,
             1
-          ]
+          ],
+          "update": {
+            "from": 45,
+            "date": "2026-12-22",
+            "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans"
+          }
         },
         "d15": {
           "value": 25,
@@ -337,7 +349,7 @@
         "s15": {
           "value": 90,
           "conf": "high",
-          "basis": "Copied from s14. On pausing: 'shorter pause lengths (like five years) seem like no-brainers.' Plan A's pause targets frontier general AI, as s15 does.",
+          "basis": "On pausing: 'shorter pause lengths (like five years) seem like no-brainers.' The pause he backs targets the most powerful general AI, as this one does.",
           "src": [
             0,
             7,
@@ -382,7 +394,7 @@
         "p7": {
           "value": 45,
           "conf": "high",
-          "basis": "June 2026: AGI, defined as AI that can 'do 90% of knowledge work jobs', at 'a 50% chance by 2034'. This item's bar (beat the best experts at nearly every computer task, before 2035) is a little higher.",
+          "basis": "June 2026: AI that can 'do 90% of knowledge work jobs', at 'a 50% chance by 2034'. The bar here, beating the best experts at nearly every computer task before 2035, is a little higher.",
           "src": [
             0,
             4
@@ -399,18 +411,24 @@
           ]
         },
         "p9": {
-          "value": 60,
+          "value": 68,
           "conf": "med",
-          "basis": "A full pause would help alignment only a little and mostly delay the reckoning, he says, but his preferred design is this one: a slow agreed training rate that lets researchers test models thoroughly.",
+          "basis": "Dec 2026: the only really safe way to get an AI that does not want to kill us 'is to pause AI until we know what we're doing'. Not higher: in June he thought a full pause would help alignment only a little.",
           "src": [
+            15,
             0
-          ]
+          ],
+          "update": {
+            "from": 60,
+            "date": "2026-12-22",
+            "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans"
+          }
         },
         "d21": {
           "value": 72,
           "pct": 40,
           "conf": "low",
-          "basis": "≈ 40 %: above d20, since he expects hacking and other misuse scares before any takeover (2025) in the same race; no number of his own for mass casualties. Inferred.",
+          "basis": "≈ 40 %: he expects hacking and other misuse scares before any takeover (2025), in the same race; he gives no number of his own for a disaster that kills millions. Inferred.",
           "src": [
             0,
             5
@@ -431,12 +449,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "steven-pinker",
       "name": "Steven Pinker",
-      "role": "Johnstone Family Professor of Psychology at Harvard University; author of Enlightenment Now and Rationality (as of Sept 2026)",
+      "role": "Johnstone Family Professor of Psychology at Harvard University; author of Enlightenment Now and Rationality (as of Dec 2026)",
       "camp": "doom sceptic: AI safety is ordinary engineering",
       "bio": "Harvard cognitive psychologist and author of The Better Angels of Our Nature, Enlightenment Now (2018) and Rationality (2021). Since 2018 he has argued that AI-doom scenarios confuse intelligence with motivation and treat it as a 'miraculous elixir'; real AI hazards such as job loss, biased sorting and deception are engineering and policy problems. Debated Stuart Russell (2020) and Scott Aaronson (2022). In Sept 2026 he called the kill-us-all scenarios 'preposterous'. He signed none of the 2023 or 2025 AI-risk statements.",
       "oneLiner": "The doom scenarios are 'preposterous'; being smart is not wanting power. Treat AI as normal technology: test it, fix real harms, keep going.",
@@ -542,6 +560,12 @@
           "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
           "date": "2026-11-23",
           "note": "Says training caps, slowing all development, a treaty banning superintelligence and a long pause are 'blunt, probably unenforceable, almost certainly unattainable, and in some cases counterproductive'. Prefers liability, accident reports, outside audits, kill switches."
+        },
+        {
+          "title": "The Michael Shermer Show #644: Steven Pinker, AI Doomsday Predictions Don't Add Up (transcript)",
+          "url": "https://www.skeptic.com/michael-shermer-show/steven-pinker-ai-doomsday-predictions-dont-add-up/",
+          "date": "2026-11-27",
+          "note": "The show's own transcript, with some garbled passages. Best models now 'smarter than humans. Certainly a lot of tasks, maybe most tasks. Maybe we already have superintelligence'; but what 'all tasks' means is 'completely unclear'."
         }
       ],
       "predictions": {
@@ -794,7 +818,7 @@
         "s15": {
           "value": 3,
           "conf": "med",
-          "basis": "Copied from s14. He sees no danger a freeze would avert and warns that doom fears lead to abandoning helpful technology; the narrowing does not change that. Inferred.",
+          "basis": "He sees no danger a freeze would avert and warns that doom fears lead people to give up helpful technology. Inferred.",
           "src": [
             8,
             0,
@@ -842,14 +866,19 @@
           ]
         },
         "p7": {
-          "value": 15,
+          "value": 25,
           "conf": "med",
-          "basis": "Sept 2026: LLMs proved more general than he expected, but any intelligent system is good at some problems and not others; AGI is incoherent, like a general machine. Best at nearly everything by 2035 runs against that.",
+          "basis": "Nov 2026: the best models are now 'smarter than humans. Certainly a lot of tasks, maybe most tasks.' But that is not the best experts at nearly every task, and he finds 'smarter at all tasks' an unclear idea.",
           "src": [
+            17,
             15,
-            9,
-            2
-          ]
+            9
+          ],
+          "update": {
+            "from": 15,
+            "date": "2026-12-22",
+            "url": "https://www.skeptic.com/michael-shermer-show/steven-pinker-ai-doomsday-predictions-dont-add-up/"
+          }
         },
         "p8": {
           "value": 28,
@@ -893,7 +922,7 @@
           "value": 0,
           "pct": 0.1,
           "conf": "high",
-          "basis": "≤ 0.1 %: 'The scenarios are preposterous' (Sept 2026); he is 'sceptical of the prophecy that AI will murder every last human'. His doubt is about the premise, not the brakes.",
+          "basis": "≤ 0.1 %: 'The scenarios are preposterous' (Sept 2026); he is 'sceptical of the prophecy that AI will murder every last human'.",
           "src": [
             0,
             15
@@ -904,7 +933,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }

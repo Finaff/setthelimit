@@ -347,3 +347,26 @@ Period searched: 7 Nov → 2 Dec 2026.
 - Wikipedia says Meta "supports an immediate ban on recursive self-improvement". The article it cites (Euronews, read) does not say that. Not used.
 - Not found: any reaction to Anthropic's 30 Nov delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
 - Role: no change found.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026.
+
+### Elon Musk
+
+**Changed:** no prediction.
+
+- Tim Pool interview (transcript posted 7 Dec, read, https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/): "I think the most likely outcome will be good. In fact, maybe great"; "We've been in recursive self-improvement for a while"; "you want a maximally truth-seeking AI". Fits p7 97, p2 95 and s10 60. No number on risk.
+  - **Misattributed:** ChainCatcher and TokenPost say Musk called himself an "AI extremist" and opposed slowing AI through rules. In the transcript it is Tim Pool who says he is "an AI maximalist" and argues against slowing down. Musk only answers "Just tear off that superintelligence mandate", which is unclear. s13 and s6 stay.
+- X, 11 Dec (read through the fxtwitter mirror, https://x.com/elonmusk/status/2131491934745264224): "The probability is ~100%", answering a post about superintelligence by the end of 2028. p7 is already at 97.
+- X, 19 Dec (OfficeChai, second-hand): Anthropic's safeguards have had a "blast radius" that is "way too large". About one company's rules; no item moves.
+- The four-state complaint quotes older remarks of his. No reply from him or SpaceX found. Not found either: a comment on Trump at the G20 or the chip export bill.
+- **Source 11** (xAI framework PDF): the page returns 404. xAI serves a document with the same title and date at another address; added as source 18. The line quoted in source 11's note is not in that copy, and the removed file could not be opened to compare. No prediction uses either.
+- Role: unchanged. Grok's documentation still says SpaceXSI; press reports of 7 Dec on the end of the Tesla–SpaceX merger talks call him CEO of both.
+
+### Mark Zuckerberg
+
+**Changed:** no prediction. Role line re-checked on Meta's site ("Founder, Chairman and Chief Executive Officer"); date moved to Dec 2026.
+
+- No new statement of his own on these questions found. Meta's year-end page (December, https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/) has no quote from him.
+- The four-state filings quote his August essay (source 0). No reply from him or Meta found. Not found either: a comment on Trump at the G20, the Riemann proof or the chip export bill.

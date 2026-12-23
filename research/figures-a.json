@@ -240,7 +240,7 @@
         "s5": {
           "value": 10,
           "conf": "med",
-          "basis": "Prescriptive version: no, your country should not push ahead; it should seek a treaty.",
+          "basis": "No: he says your country should seek a treaty, not push ahead.",
           "src": [
             7,
             0
@@ -436,7 +436,7 @@
         "s15": {
           "value": 97,
           "conf": "high",
-          "basis": "Copied from s14. His halt targets large-scale general AI, which is what s15 stops. TIME, 2023: 'Shut it all down', worldwide, 'no exceptions'. Ten years is less than he asks, but he would press.",
+          "basis": "TIME, 2023: 'Shut it all down', worldwide, 'no exceptions'. His halt targets large general AI, as this button does. Ten years is less than he asks, but he would want it pressed.",
           "src": [
             0,
             2,
@@ -513,7 +513,7 @@
         "p9": {
           "value": 50,
           "conf": "med",
-          "basis": "Item now means going more slowly, not stopping. He holds that a short pause is not enough and only a halt long enough for alignment or smarter humans changes the outcome; a slower road to the same ASI does little.",
+          "basis": "He holds that a short pause is not enough: only a halt long enough for alignment, or for smarter humans, changes the outcome. A slower road to the same superintelligence does little.",
           "src": [
             0,
             6,
@@ -943,7 +943,7 @@
         "d11": {
           "value": 75,
           "conf": "low",
-          "basis": "Rejects the premise that AI could threaten humanity; if it could, he would expect ordinary failures first, found and fixed as with any software. Inferred.",
+          "basis": "He does not believe AI could threaten humanity. If it could, he would expect ordinary failures first, found and fixed as with any software. Inferred.",
           "src": [
             0,
             2
@@ -969,7 +969,7 @@
         "s15": {
           "value": 1,
           "conf": "high",
-          "basis": "Copied from s14; the narrowing does not help. Manifesto: 'any deceleration of AI will cost lives'. General systems are the AI he champions.",
+          "basis": "Manifesto: 'any deceleration of AI will cost lives'. General-purpose AI, the kind this button stops, is the kind he champions.",
           "src": [
             2
           ]
@@ -1061,7 +1061,7 @@
           "value": 0,
           "pct": 0.1,
           "conf": "high",
-          "basis": "≤ 0.1 %: 'AI doesn't want, it doesn't have goals, it doesn't want to kill you, because it's not alive' (2023). Full speed is the path he asks for; the premise is a category error to him.",
+          "basis": "≤ 0.1 %: 'AI doesn't want, it doesn't have goals, it doesn't want to kill you, because it's not alive' (2023). Full speed is the path he asks for; the very question is a mistake to him.",
           "src": [
             0,
             2
@@ -1485,7 +1485,7 @@
         "s15": {
           "value": 1,
           "conf": "high",
-          "basis": "Copied from s14; narrowing to general AI changes nothing. 'I don't think stagnation or slowing down is actually an option' (Lex #407).",
+          "basis": "'I don't think stagnation or slowing down is actually an option' (Lex #407). General-purpose AI is what he wants to speed up.",
           "src": [
             1,
             2,
@@ -2039,7 +2039,7 @@
         "s15": {
           "value": 1,
           "conf": "high",
-          "basis": "Copied from s14. General-purpose AI is the path he works on; on slowing down: 'Everyone should make fun of them now' (X, Sept 2026).",
+          "basis": "On calls to slow down: 'Everyone should make fun of them now' (X, Sept 2026). General-purpose AI is the path he works on.",
           "src": [
             9
           ]
@@ -2647,7 +2647,7 @@
         "s15": {
           "value": 70,
           "conf": "low",
-          "basis": "Up from 60. His stated reason not to stop 'altogether' was medicine, and s15 lets specialised medical AI keep improving. Told the Senate (Sept 2026) that AI will get out of control unless we slow down.",
+          "basis": "Medicine was his stated reason not to stop 'altogether', and this button spares medical AI. He told the Senate (Sept 2026) that AI will get out of control unless we slow down.",
           "src": [
             4,
             9,
@@ -3231,7 +3231,7 @@
         "s15": {
           "value": 92,
           "conf": "high",
-          "basis": "Up from 88: s15 matches his own answer. Asked about a stop button: 'I would press the button because I care about my children', while sparing AI 'that is clearly not dangerous' (Diary of a CEO).",
+          "basis": "Asked about a stop button: 'I would press the button because I care about my children', while sparing AI 'that is clearly not dangerous' (Diary of a CEO). This button does the same.",
           "src": [
             5,
             4
@@ -3666,7 +3666,7 @@
         "s5": {
           "value": 70,
           "conf": "med",
-          "basis": "2025 Senate: the US lead over China is 'not a huge amount of time'. But Sept 2026: 'no amount of American competitive pressure should justify recklessness'. No verbatim 'keep pushing'.",
+          "basis": "2025 Senate: the US lead over China is 'not a huge amount of time'. But Sept 2026: 'no amount of American competitive pressure should justify recklessness'.",
           "src": [
             10,
             3
@@ -3875,7 +3875,7 @@
         "s15": {
           "value": 5,
           "conf": "med",
-          "basis": "Copied from s14. General-purpose frontier AI is exactly what OpenAI builds. 'When we talk about pacing, we do not mean stopping' (X, 14 Sep 2026).",
+          "basis": "'When we talk about pacing, we do not mean stopping' (X, 14 Sep 2026). General-purpose AI, which the button stops, is exactly what OpenAI builds.",
           "src": [
             10,
             8,

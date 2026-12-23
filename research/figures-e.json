@@ -8,7 +8,7 @@
     {
       "id": "david-sacks",
       "name": "David Sacks",
-      "role": "Venture capitalist (Craft Ventures), All-In podcast co-host; co-chair of the President's Council of Advisors on Science and Technology; White House AI & Crypto Czar until March 2026 (as of Sept 2026)",
+      "role": "Venture capitalist (Craft Ventures), All-In podcast co-host; co-chair of the President's Council of Advisors on Science and Technology; White House AI & Crypto Czar until March 2026 (as of Dec 2026)",
       "camp": "race-to-win accelerationist; anti-'doomer'",
       "bio": "Craft Ventures founder and All-In co-host. As Trump's Special Advisor for AI and Crypto (Jan 2025 to March 2026) he co-signed America's AI Action Plan, defended Nvidia H20 sales to China and drove the December 2025 order against state AI laws. Now co-chairs the advisory council PCAST. He says the 'doomer narratives were wrong', accuses Anthropic of 'regulatory capture' through fear, and backs open weights. In Sept 2026 he told the top labs to 'go ahead' and pace themselves, without a licence regime or antitrust waiver.",
       "oneLiner": "The risks can be managed; a pause hands the frontier to China. Labs may slow themselves; liability law, not licences, keeps them honest.",
@@ -360,7 +360,7 @@
         "s15": {
           "value": 2,
           "conf": "high",
-          "basis": "Copied from s14. 'I think these risks can be managed, and I do not want to stop' (CBS, Sept 2026). General-purpose AI is the race he wants America to win.",
+          "basis": "'I think these risks can be managed, and I do not want to stop' (CBS, Sept 2026). General-purpose AI is the race he wants America to win.",
           "src": [
             1,
             6
@@ -404,7 +404,7 @@
         "p6": {
           "value": 25,
           "conf": "med",
-          "basis": "Job-loss fears are 'as overhyped as AGI itself'; on 10-15% unemployment, 'there's no evidence of that' (2026). The harm he does fear is state-corporate censorship, one part of this item.",
+          "basis": "Job-loss fears are 'as overhyped as AGI itself'; on 10-15% unemployment, 'there's no evidence of that' (2026). The harm he does fear is censorship by governments and big companies.",
           "src": [
             6,
             2,
@@ -456,7 +456,7 @@
           "value": 0,
           "pct": 0.1,
           "conf": "med",
-          "basis": "≤ 0.1 %: on the chance AI kills humanity, zero if we do the right things (Sept 2026), and his right things are no pause and no new regulator, i.e. full speed. Conditional, hence med.",
+          "basis": "≤ 0.1 %: on the chance AI kills humanity, zero if we do the right things (Sept 2026), and his right things are no pause and no new regulator, i.e. full speed. He puts a condition on it, so our confidence is medium.",
           "src": [
             13,
             1,
@@ -468,7 +468,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }

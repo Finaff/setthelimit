@@ -386,3 +386,31 @@ Checked, unchanged:
 - **s15 3, s8 12**: consistent.
 - Role: unchanged. Not found: any reaction to Anthropic's delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
 - Reading note: the page was read through a tool that returns short extracts. The key passage came back with the same wording several times.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026.
+
+**Scott Alexander** — two values changed, both from "How Could AI Kill All Humans?" (5 Dec, source 15, read in full). It ends: "Your control scheme has to win every time; the AI only has to win once. Under those circumstances, the only really safe solution is to have the AI not want to kill you in the first place, and the only really safe way to make that happen is to pause AI until we know what we're doing."
+
+- **d14 45 med → 35 med.** He now argues that control alone fails in the long run. Not lower, because in June he gave a good US-China pause 40 %.
+- **p9 60 med → 68 med.** A pause is "the only really safe way". Not higher, because he speaks of a pause, not a slower pace, and in June he thought a full pause would help alignment only a little.
+
+Checked, unchanged:
+- **Did he answer Pinker's 23 Nov essay? In part.** "Testing The Multiple Stage Fallacy" (7 Dec, https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy) answers one argument, the chain of six unlikely steps. He calls that reasoning "neither reasonable nor honest" and says he is "still not sure what to do about the majority" of the essay. The 8 % and 4 % in the post are Claude's estimates, not his. d20 stays.
+- Open Thread 465 (21 Dec, https://www.astralcodexten.com/p/open-thread-465): "excited about" California's SB 27, "which significantly limits the speed of recursive self-improvement". Fits s8 92 and s13 8. The bill caps research computing power and delays internal use; it is not approval before release, so s6 stays at 60.
+- "Against SURA" (31 Oct, missed in earlier runs, read on LessWrong through a tool that returns extracts, https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura): against labs stopping alone, for a global pause by treaty. Fits s4 85, s5 50 and s15 90.
+- d11 stays at 50: he gave that number himself in June.
+- Role: re-checked on his blog; date moved to Dec 2026.
+- Not found: a comment on the four-state lawsuit, Trump at the G20 or the chip export bill. Three subscriber-only posts (15–17 Dec) were not read.
+
+**Steven Pinker** — one value changed.
+
+- **p7 15 med → 25 med.** Michael Shermer Show #644 (27 Nov, just before this period and missed last time; source 17, the show's own transcript, passage read in full): "I'd be willing to say that the best frontier AI models now are smarter than humans. Certainly a lot of tasks, maybe most tasks. Maybe we already have superintelligence." Not higher, because he compares with humans, not with the best experts, and finds what "all tasks" means "completely unclear". The transcript has garbled passages, so not high.
+
+Checked, unchanged:
+- "Stop Prophesying Doom" (Persuasion, 7 Dec, https://www.persuasion.community/p/stop-prophesying-doom, read up to the paywall): a shorter version of the November essay. If each of six steps had an even chance, the result "falls below 2 percent"; "Make a few of the steps long shots, and it becomes negligible." This is an illustration, not his estimate, so d20 stays at 0.
+- Same Shermer interview: liability, air gaps and thorough testing (s6 35); people react "from the first signs" (d11 85); "a genuine threat that AI could provide recipes for synthesizing dangerous pathogens" (d21 33); p2 stays at 30, since he says nothing there about paid work.
+- X, 22 Dec (feed on his site, cut off): theorem-proving AI shows the power of "neurosymbolic" AI. No item moves.
+- Role: re-checked on his site (https://stevenpinker.com/); date moved to Dec 2026.
+- Not found: any reaction to the four-state lawsuit, Trump at the G20 or the chip export bill.

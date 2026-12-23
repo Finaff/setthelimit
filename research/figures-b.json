@@ -982,7 +982,7 @@
         "s15": {
           "value": 40,
           "conf": "low",
-          "basis": "Up from 35: AI tools for science like AlphaFold keep improving, which answers part of his objection. But he sees AGI as the ultimate tool for science and asks only for a slightly slower pace.",
+          "basis": "AI tools for science like AlphaFold would keep improving, which answers part of his objection. But he sees general AI as the ultimate tool for science and asks only for a slightly slower pace.",
           "src": [
             9,
             0,
@@ -1484,7 +1484,7 @@
         "s15": {
           "value": 92,
           "conf": "high",
-          "basis": "Copied from s14. Diary of a CEO: 'if there was a button... pause progress for 50 years, yes, I would do it.' Narrowing to general AI only makes it easier.",
+          "basis": "Diary of a CEO: 'if there was a button... pause progress for 50 years, yes, I would do it.' This one lasts ten years and stops only general AI.",
           "src": [
             1,
             6
@@ -1794,7 +1794,7 @@
         "s5": {
           "value": 8,
           "conf": "med",
-          "basis": "The cited quote is about hype selling products, not about states. Closest: the race is 'not a preordained path where our only choice is how fast to run' (DAIR statement, 2023).",
+          "basis": "She calls the AI race 'not a preordained path where our only choice is how fast to run' (DAIR statement, 2023). She has not spoken about rival countries directly.",
           "src": [
             4,
             0
@@ -1980,7 +1980,7 @@
         "s15": {
           "value": 55,
           "conf": "low",
-          "basis": "Up from 40. The button stops only the race to ever larger general models, which she calls a choice, not destiny; scoped tools go on. Yet she rejects the premise that such AI is dangerous.",
+          "basis": "The button stops only the race to ever larger general models, which she calls a choice, not destiny; smaller tools go on. But she does not believe such AI is dangerous in itself.",
           "src": [
             4,
             8,
@@ -2476,7 +2476,7 @@
         "d12": {
           "value": 55,
           "conf": "low",
-          "basis": "Machines are 'too unreliable, and hence not worthy of our trust'; alignment by training data 'is a mess'. Doubts LLMs lead to smarter-than-human AI, so the premise is not his. Inferred.",
+          "basis": "Machines are 'too unreliable, and hence not worthy of our trust'; alignment by training data 'is a mess'. But he doubts today's AI leads to smarter-than-human AI. Inferred.",
           "src": [
             11,
             1
@@ -2523,7 +2523,7 @@
         "s15": {
           "value": 65,
           "conf": "low",
-          "basis": "Up from 55. His objection was that other AI research should go on; s15 spares specialised tools. Wants reckless systems stopped and OpenAI shut for a time (Sept 2026); sees LLM scaling as a dead end.",
+          "basis": "Wants reckless systems stopped and OpenAI shut for a time (Sept 2026), and sees ever larger chatbots as a dead end. Other AI research could go on, which was his objection to a full stop.",
           "src": [
             11,
             13,
@@ -3002,7 +3002,7 @@
         "s15": {
           "value": 25,
           "conf": "med",
-          "basis": "Copied from s14. d/acc favours defensive tools, but his objection is to pausing for its own sake ('what are you buying time for?') and he floated at most 1-2 years.",
+          "basis": "He objects to pausing for its own sake ('what are you buying time for?') and floated at most 1-2 years. He prefers to speed up tools that protect people.",
           "src": [
             5,
             2
@@ -3090,7 +3090,7 @@
           "value": 53,
           "pct": 12,
           "conf": "low",
-          "basis": "≈ 12 %: a little above d20: he expects defence to win on bio and cyber (d/acc; AI-driven verification favours defenders, Sept 2026), so misuse adds little to takeover risk. Inferred.",
+          "basis": "≈ 12 %: he expects defence to win on biology and hacking (AI-driven checking favours defenders, Sept 2026), so misuse adds little to the risk of a takeover. Inferred.",
           "src": [
             3,
             7,
@@ -3512,7 +3512,7 @@
         "s15": {
           "value": 95,
           "conf": "high",
-          "basis": "Up from 92. s15 is his own programme: 'Tool AI as long as we don't build AGI, which is unnecessary, undesirable and preventable' (Web Summit, 2024). Tool AI keeps improving.",
+          "basis": "This is his own programme: 'Tool AI as long as we don't build AGI, which is unnecessary, undesirable and preventable' (Web Summit, 2024). Tool AI keeps improving here.",
           "src": [
             7,
             0,
@@ -3601,7 +3601,7 @@
           "value": 94,
           "pct": 85,
           "conf": "med",
-          "basis": "≈ 85 %: losing control is his main case and would kill far more than millions; he also expects more incidents like the Hugging Face breach soon. A little above d20.",
+          "basis": "≈ 85 %: losing control is his main fear and would kill far more than millions; he also expects more incidents like the Hugging Face breach soon.",
           "src": [
             11,
             12,
@@ -4072,7 +4072,7 @@
         "s15": {
           "value": 85,
           "conf": "med",
-          "basis": "Copied from s14. Plan A delays superintelligence a decade behind a verifiable brake; a stop on general AI serves that aim, though Plan A lets AI reach top-human level first.",
+          "basis": "His Plan A delays superintelligence by a decade behind a brake that can be checked. A stop on general AI serves that aim, though Plan A lets AI reach top-human level first.",
           "src": [
             1,
             9,
@@ -4167,7 +4167,7 @@
           "value": 94,
           "pct": 85,
           "conf": "med",
-          "basis": "≈ 85 %: AI 2027's race ending, where nobody brakes, ends with AI killing humanity; mass-casualty misuse on the way also counts, so a little above d20.",
+          "basis": "≈ 85 %: in the race ending of AI 2027, where nobody brakes, AI kills humanity. Misuse that kills many people on the way also counts.",
           "src": [
             0,
             12,
@@ -4554,7 +4554,7 @@
         "s15": {
           "value": 12,
           "conf": "low",
-          "basis": "Copied from s14. Superintelligence from general systems is the prize he says the free world must win; he would spend only months of a lead on safety.",
+          "basis": "Superintelligence from general systems is the prize he says the free world must win; he would spend only months of a lead on safety.",
           "src": [
             3,
             2,

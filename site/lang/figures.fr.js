@@ -97,25 +97,25 @@ window.STL_FIGURES_FR = {
   "oneLiner": "L’IA générale vers 2027\u00a0; le monde libre doit gagner la course à la superintelligence, sous contrôle gouvernemental, avec un travail sérieux sur l’alignement."
  },
  "sam-harris": {
-  "role": "Neuroscientifique, philosophe et auteur ; animateur du balado Making Sense — en date de sept. 2026",
+  "role": "Neuroscientifique, philosophe et auteur ; animateur du balado Making Sense — en date de déc. 2026",
   "camp": "intellectuel public alarmé qui ne voit aucun frein à tirer",
   "bio": "Neuroscientifique, philosophe et animateur du balado Making Sense. Dans sa conférence TED de 2016 sur la perte de contrôle de l’IA, il soutenait qu’une IA surhumaine est inévitable et que nous n’arrivons pas à ressentir « la réaction émotionnelle appropriée ». Il a depuis reçu Yudkowsky, Russell, Bostrom, Kokotajlo, Bengio et Tristan Harris, débattu avec Marc Andreessen (2023) et signé la déclaration du CAIS de 2023 sur le risque d’extinction. Il n’a signé ni la lettre de 2023 réclamant une pause ni la déclaration de 2025 sur la superintelligence.",
   "oneLiner": "L’IA surhumaine s’en vient et « la moindre divergence » entre ses buts et les nôtres pourrait nous détruire ; il veut des règles et une coordination mondiale, mais ne voit aucun frein à tirer."
  },
  "scott-alexander": {
-  "role": "Psychiatre et auteur du blogue Astral Codex Ten (auparavant Slate Star Codex) ; coauteur du scénario « AI 2027 » (en date de sept. 2026)",
+  "role": "Psychiatre et auteur du blogue Astral Codex Ten (auparavant Slate Star Codex) ; coauteur du scénario « AI 2027 » (en date de déc. 2026)",
   "camp": "prévisionniste inquiet, « moins catastrophiste » que d’autres",
   "bio": "Psychiatre, auteur du blogue Astral Codex Ten. Il a coécrit le scénario « AI 2027 » (avril 2025) avec l’AI Futures Project de Daniel Kokotajlo et a contribué à sa suite de juillet 2026, « Plan A ». Dans « My AI Opinions » (juin 2026), il évalue à 20 % le risque que l’IA anéantisse l’humanité (33 % en 2023) et à 50 % la probabilité d’une IA générale d’ici 2034, et dit appuyer le militantisme en faveur d’une pause, « nerveusement, mais résolument ». Il préfère une entente entre les États-Unis et la Chine, avec surveillance des centres de données, à un arrêt unilatéral, et reste neutre sur les modèles à poids ouverts. Son nom ne figure ni sur la déclaration du CAIS de 2023 ni sur celle de 2025 sur la superintelligence.",
   "oneLiner": "Il chiffre le risque à 20 % : nous survivrons plus probablement, mais c’est beaucoup trop élevé. Il veut un ralentissement vérifié entre les États-Unis et la Chine, ni course ni arrêt permanent."
  },
  "steven-pinker": {
-  "role": "Professeur de psychologie à l’Université Harvard (chaire Johnstone Family) ; auteur de Enlightenment Now et de Rationality (en date de sept. 2026)",
+  "role": "Professeur de psychologie à l’Université Harvard (chaire Johnstone Family) ; auteur de Enlightenment Now et de Rationality (en date de déc. 2026)",
   "camp": "sceptique du catastrophisme : la sécurité de l’IA relève du génie ordinaire",
   "bio": "Psychologue cognitiviste à Harvard, auteur de The Better Angels of Our Nature, de Enlightenment Now (2018) et de Rationality (2021). Depuis 2018, il soutient que les scénarios catastrophes sur l’IA confondent intelligence et motivation et traitent l’intelligence comme un « élixir miraculeux » ; les vrais dangers de l’IA, comme les pertes d’emplois, le tri biaisé et la tromperie, sont des problèmes d’ingénierie et de politiques publiques. Il a débattu avec Stuart Russell (2020) et Scott Aaronson (2022). En septembre 2026, il a qualifié de « absurdes » les scénarios où l’IA nous tue tous. Il n’a signé aucune des déclarations de 2023 ou de 2025 sur les risques de l’IA.",
   "oneLiner": "Les scénarios catastrophes sont « absurdes » ; être intelligent, ce n’est pas vouloir le pouvoir. L’IA est une technologie normale : on la teste, on corrige les vrais torts et on continue."
  },
  "david-sacks": {
-  "role": "Investisseur en capital de risque (Craft Ventures), coanimateur du balado All-In ; coprésident du Conseil des conseillers du président en science et technologie (PCAST) ; « tsar » de l’IA et de la crypto à la Maison-Blanche jusqu’en mars 2026 (en date de sept. 2026)",
+  "role": "Investisseur en capital de risque (Craft Ventures), coanimateur du balado All-In ; coprésident du Conseil des conseillers du président en science et technologie (PCAST) ; « tsar » de l’IA et de la crypto à la Maison-Blanche jusqu’en mars 2026 (en date de déc. 2026)",
   "camp": "accélérationniste de la course à gagner ; anti-« doomers »",
   "bio": "Fondateur de Craft Ventures et coanimateur d’All-In. Conseiller spécial de Trump pour l’IA et la crypto (janv. 2025 à mars 2026), il a cosigné l’America’s AI Action Plan, défendu la vente de puces Nvidia H20 à la Chine et piloté le décret de décembre 2025 contre les lois des États sur l’IA. Il copréside maintenant le conseil consultatif PCAST. Il affirme que les « récits catastrophistes avaient tort », accuse Anthropic de « capture réglementaire » par la peur et défend les modèles à poids ouverts. En septembre 2026, il a dit aux grands labos : « allez-y », ralentissez de vous-mêmes, sans régime de permis ni exemption antitrust.",
   "oneLiner": "Les risques se gèrent ; une pause livrerait la frontière à la Chine. Que les labos ralentissent d’eux-mêmes : c’est la responsabilité civile, pas un permis, qui les tient."
@@ -127,7 +127,7 @@ window.STL_FIGURES_FR = {
   "oneLiner": "L’IA est plus risquée que le nucléaire et rien ne l’arrêtera\u00a0: bâtissons-en une qui cherche la vérité, et que les labos rivaux se surveillent."
  },
  "mark-zuckerberg": {
-  "role": "Fondateur, président du conseil et PDG de Meta\u00a0; a créé Meta Superintelligence Labs en juin 2025 (en date de sept. 2026)",
+  "role": "Fondateur, président du conseil et PDG de Meta\u00a0; a créé Meta Superintelligence Labs en juin 2025 (en date de déc. 2026)",
   "camp": "bâtisseur d’une superintelligence distribuée\u00a0; anti-catastrophisme",
   "bio": "Il dirige Meta et ses Superintelligence Labs (modèles Muse). Il a publié Llama à poids ouverts et écrit que «\u00a0l’IA à code source ouvert est la voie à suivre\u00a0» (2024), puis que Meta devra être «\u00a0prudente quant à ce qu’elle choisit de publier en code ouvert\u00a0» (2025). En 2017, il jugeait les scénarios apocalyptiques «\u00a0plutôt irresponsables\u00a0». Son essai d’août 2026 soutient que la sécurité vient d’un équilibre des pouvoirs, pas de quelques labos\u00a0; il admet qu’une IA qui s’améliore elle-même poursuit «\u00a0ses propres buts\u00a0» et promet de consacrer l’essentiel du calcul à servir les gens. Quand son propre scientifique en chef a signé la lettre «\u00a0Pacing the Frontier\u00a0», il a répondu que chaque labo peut régler sa cadence sans coordination.",
   "oneLiner": "La sécurité vient d’un équilibre des pouvoirs\u00a0: la superintelligence entre toutes les mains, chaque labo à sa cadence, sans ralentissement coordonné."

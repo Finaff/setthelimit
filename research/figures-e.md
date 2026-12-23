@@ -275,3 +275,16 @@ Period searched: 7 Nov → 2 Dec 2026.
 - All-In, mid-Nov (ZeroHedge, second-hand, https://www.zerohedge.com/ai/was-jensen-taken-out-over-open-source-sacks-says-anthropics-safetyist-allies-want-all-models-and): "They want all the models and all the chips to be controlled by the government." Fits p4 92 and s11 92.
 - Not found: any comment on the Trump–Xi meeting, California's suit, the SAFE AI Act draft or the Riemann hypothesis proof made with AI. The transcript of All-In's 20 Nov episode refused our reader.
 - Role: no change found. We have no new check of his own pages.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026.
+
+**Changed:** no prediction. Role line re-checked: the White House page still lists him as PCAST co-chair (https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/, undated) and Craft Ventures lists him as a partner. Date moved to Dec 2026.
+
+- **David Sacks**, All-In no. 300 (12 Dec). Quotes read on ZeroHedge (https://www.zerohedge.com/ai/sacks-unloads-anthropic-has-fully-captured-washington-and-mask) and OfficeChai, so second-hand: "Dario has achieved regulatory capture of Washington"; a threshold of 10^25 FLOPs (units of training computing) is "a ridiculously low standard". Fits s6 4 and s11 92.
+- Same episode: he puts "P(Orwell)", the chance of an AI surveillance society, at about 90 % and calls open source the answer. Seen only in search results; the RealClearPolitics page refused our reader. p4 is already at 92.
+- TomorrowX Summit (25 Nov, Dealroom, second-hand, https://dealroom.co/news/talk-BwEYELVCYTU-a-federal-ai-department-that-pre-approves-every-model-would-be-dystopian/): "I'm not on the doomer side", but a winner-take-all race "based on recursive self-improvement is deeply worrisome". According to the article he would back turning the White House accord into law, but not approval before release. No item moves.
+- All-In, 5 and 19 Dec (Shortform summaries, second-hand): export controls buy only two or three years; the US should build more at home. Fits s5 97. They also have him saying that AI is getting closer to solving every defined math problem; not enough to move p7.
+- Not found: a comment on the four-state lawsuit, on Trump's G20 speech or on the export bill vote itself.
+- Not verified: the full episodes (the transcript site refused our reader).

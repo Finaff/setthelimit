@@ -245,3 +245,8 @@
 
 ## 2026-12-02 (weekly routine)
 - Why-now to 2 Dec 2026 (14 facts), 22 figures reviewed, 10 predictions changed (Altman d14 s8, Amodei s6 s15, Andreessen p2, Kokotajlo p7, Pinker s4 p8 p9 s13), Musk role line (SpaceXSI). Report: research/weekly/2026-12-02.md. Deployed.
+
+## 2026-12-22 (full site update)
+- Site-wide audit + routine: privacy, method, home and sharing copy corrected; display fixes; 440 French justifications (site/lang/basis.fr.js, tools/basis-fr.mjs);
+  tools/audit-site.mjs (counts, version, 318 source links); weekly-health.sh now runs in about 3 s. Why-now to 22 Dec, 22 figures reviewed, 9 predictions changed.
+  Report: research/weekly/2026-12-22.md. Deployed.

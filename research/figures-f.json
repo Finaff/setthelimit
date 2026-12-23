@@ -83,7 +83,7 @@
           "title": "xAI: Frontier Artificial Intelligence Framework (effective 30 June 2026)",
           "url": "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-99c40684.pdf",
           "date": "2026-06-30",
-          "note": "Company policy, not his own words; located via search and outside reviews (SaferAI, AI Lab Watch), PDF not read in full. Treats loss of control as a named risk: the aim is 'to design safeguards into Grok to avoid losing control'. Critics rate it weak."
+          "note": "Company policy, not his own words; located via search and outside reviews (SaferAI, AI Lab Watch), PDF not read in full. Treats loss of control as a named risk: the aim is 'to design safeguards into Grok to avoid losing control'. Critics rate it weak. The original page is gone (404, checked 22 Dec 2026); xAI serves a framework with the same title and date at another address (see the 'live copy' entry)."
         },
         {
           "title": "TechCrunch: Elon Musk's SpaceX officially acquires Elon Musk's xAI",
@@ -120,6 +120,12 @@
           "url": "https://docs.grok.com/developers/release-notes",
           "date": "2026-12-02",
           "note": "Role only. The company's own pages call the maker of Grok 4.7 'SpaceXSI'."
+        },
+        {
+          "title": "xAI: Frontier Artificial Intelligence Framework (effective 30 June 2026), live copy",
+          "url": "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf",
+          "date": "2026-06-30",
+          "note": "Company policy, not his own words. Same title and effective date as the removed page, on xAI's own server; read in full 22 Dec 2026. Not compared with the removed file; the line quoted in the older entry ('to avoid losing control') is not in it."
         }
       ],
       "predictions": {
@@ -355,7 +361,7 @@
         "s15": {
           "value": 8,
           "conf": "high",
-          "basis": "Copied from s14; the narrowing does not touch his reason. 'Even if there was a stop button, we probably shouldn't press it because the most likely outcome is incredible abundance.'",
+          "basis": "'Even if there was a stop button, we probably shouldn't press it because the most likely outcome is incredible abundance.'",
           "src": [
             0,
             1
@@ -394,7 +400,7 @@
         "p6": {
           "value": 50,
           "conf": "low",
-          "basis": "Expects AI to do 'any job better than any person' soon and calls for checks to deal with 'unemployment caused by AI' (2026), but frames it as abundance, not harm. Silent on fraud and surveillance.",
+          "basis": "Expects AI to do 'any job better than any person' soon and calls for cheques to deal with 'unemployment caused by AI' (2026), but frames it as abundance, not harm. Silent on fraud and surveillance.",
           "src": [
             0,
             14
@@ -434,7 +440,7 @@
           "value": 64,
           "pct": 25,
           "conf": "low",
-          "basis": "≈ 25 %: a little above d20: misuse also counts, and the peer review between labs he now backs is gone at full speed. No separate number. Inferred.",
+          "basis": "≈ 25 %: misuse also counts, and the checks between rival labs he now backs would be gone at full speed. He gives no separate number. Inferred.",
           "src": [
             5,
             13,
@@ -457,12 +463,12 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     },
     {
       "id": "mark-zuckerberg",
       "name": "Mark Zuckerberg",
-      "role": "Founder, chairman and CEO of Meta; set up Meta Superintelligence Labs in June 2025 (as of Sept 2026)",
+      "role": "Founder, chairman and CEO of Meta; set up Meta Superintelligence Labs in June 2025 (as of Dec 2026)",
       "camp": "distributed-superintelligence builder; anti-doom",
       "bio": "Runs Meta and its Superintelligence Labs (Muse models). Made Llama open-weight and wrote that 'open source AI is the path forward' (2024), then that Meta must be 'careful about what we choose to open source' (2025). In 2017 he called doomsday talk 'pretty irresponsible'. His August 2026 essay says safety comes from a balance of power, not from a few labs; he grants that self-improving AI pursues 'its own goals' and pledges most compute to serving people. When his own chief scientist signed the 'Pacing the Frontier' letter, he replied that every lab can pace itself without coordination.",
       "oneLiner": "Safety comes from a balance of power: superintelligence in everyone's hands, labs pacing themselves, no coordinated slowdown.",
@@ -799,7 +805,7 @@
         "s15": {
           "value": 5,
           "conf": "med",
-          "basis": "Copied from s14. Superintelligence from general models is Meta's stated goal: 'Any policy that slows American model releases -- even by a month -- could add significant risk'.",
+          "basis": "Superintelligence is Meta's stated goal: 'Any policy that slows American model releases -- even by a month -- could add significant risk'.",
           "src": [
             0,
             12,
@@ -903,7 +909,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }

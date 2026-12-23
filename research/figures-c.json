@@ -8,7 +8,7 @@
     {
       "id": "sam-harris",
       "name": "Sam Harris",
-      "role": "Neuroscientist, philosopher and author; host of the Making Sense podcast (as of Sept 2026)",
+      "role": "Neuroscientist, philosopher and author; host of the Making Sense podcast (as of Dec 2026)",
       "camp": "alarmed public intellectual who sees no brake to pull",
       "bio": "Neuroscientist, philosopher and host of the Making Sense podcast. His 2016 TED talk on losing control of AI argued that superhuman AI is inevitable and that we fail to muster 'an appropriate emotional response'. Since then he has hosted Yudkowsky, Russell, Bostrom, Kokotajlo, Bengio and Tristan Harris, debated Marc Andreessen (2023) and signed the 2023 CAIS statement on extinction risk. He did not sign the 2023 pause letter or the 2025 superintelligence statement.",
       "oneLiner": "Superhuman AI is coming and 'the slightest divergence' in goals could end us; wants rules and global coordination but sees no brake to pull.",
@@ -358,7 +358,7 @@
         "s15": {
           "value": 85,
           "conf": "med",
-          "basis": "Copied from s14. His case against stopping was feasibility, which the button removes; at a 10% risk 'you don't do this initial test' (Sept 2026). The narrowing only helps.",
+          "basis": "His case against stopping was that it cannot be done, which the button removes; at a 10% risk 'you don't do this initial test' (Sept 2026).",
           "src": [
             14,
             0,
@@ -437,7 +437,7 @@
           "value": 64,
           "pct": 25,
           "conf": "low",
-          "basis": "≈ 25 %: thinks a Chernobyl-scale event might be the best case and that no regulation will force anyone to slow; mass-casualty misuse adds a little to d20. Inferred.",
+          "basis": "≈ 25 %: he thinks a Chernobyl-scale event might be the best case, and that no regulation will force anyone to slow. Misuse that kills many people adds a little. Inferred.",
           "src": [
             1,
             2,
@@ -460,7 +460,7 @@
       "v6": "2026-09-30",
       "v7": "2026-10-09",
       "v8": "2026-10-09",
-      "weekly": "2026-12-02"
+      "weekly": "2026-12-22"
     }
   ]
 }

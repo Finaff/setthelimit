@@ -242,3 +242,15 @@ Period searched: 7 Nov → 2 Dec 2026.
 - Not found: any reaction to Anthropic's delay, the Trump–Xi meeting, California's suit or the SAFE AI Act draft.
 - Not verified: the episode itself (the transcript site did not answer) and the paywalled part.
 - Role: unchanged.
+
+## Weekly update (2026-12-22)
+
+Period searched: 2 Dec → 22 Dec 2026.
+
+**Changed:** no prediction. Role line re-checked on his own site (https://www.samharris.org/about); date moved to Dec 2026.
+
+- **Sam Harris**: episodes #506–#509 came out in the period. Two touch on AI:
+  - #508, "More From Sam" (18 Dec), read only through a Shortform summary, so second-hand (https://www.shortform.com/podcast/episode/making-sense-with-sam-harris-2026-12-18-episode-summary-508-more-from-sam-israel-after-netanyahu-useful-idiots-the-year-in-review-and-more). The race is a prisoner's dilemma: slowing down together would lower the risk for everyone, but no one moves first. China might back tight controls. Only a catastrophe, a "digital Chernobyl", is likely to bring rules. Fits s4 70, p9 75, p8 30 and d11 30.
+  - #509, with Jill Lepore (22 Dec), is paywalled. The public page lists "the paradox of racing to build potentially catastrophic AI" and gives no words of his (https://samharris.substack.com/p/who-elected-silicon-valley-ep-509).
+- Not found: any reaction to the four-state lawsuit, Trump at the G20, the Riemann proof or the chip export bill.
+- Not verified: the audio or transcript of #508 and #509.
